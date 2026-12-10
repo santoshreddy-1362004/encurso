@@ -6,6 +6,13 @@ export default function ElectricCursor() {
   const canvasRef = useRef(null)
 
   useEffect(() => {
+    if (
+      window.matchMedia('(pointer: coarse)').matches ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return undefined
+    }
+
     const canvas = canvasRef.current
     const ctx = canvas.getContext('2d')
     let animationId
@@ -126,8 +133,8 @@ export default function ElectricCursor() {
 
         ctx.beginPath()
         ctx.arc(s.x, s.y, s.size * s.life, 0, Math.PI * 2)
-        ctx.fillStyle = `rgba(0, 240, 255, ${s.life * 0.8})`
-        ctx.shadowColor = '#00f0ff'
+        ctx.fillStyle = `rgba(0, 255, 136, ${s.life * 0.8})`
+        ctx.shadowColor = '#00ff88'
         ctx.shadowBlur = 8
         ctx.fill()
         ctx.shadowBlur = 0
@@ -145,9 +152,9 @@ export default function ElectricCursor() {
         for (let j = 1; j < t.points.length; j++) {
           ctx.lineTo(t.points[j].x, t.points[j].y)
         }
-        ctx.strokeStyle = `rgba(0, 240, 255, ${t.life * 0.7})`
+        ctx.strokeStyle = `rgba(0, 255, 136, ${t.life * 0.7})`
         ctx.lineWidth = 1.5 * t.life
-        ctx.shadowColor = '#00f0ff'
+        ctx.shadowColor = '#00ff88'
         ctx.shadowBlur = 12 * t.life
         ctx.stroke()
 
@@ -167,8 +174,8 @@ export default function ElectricCursor() {
       const glowAlpha = isDown ? 0.15 : 0.06
       const glowRadius = isDown ? 30 : 18
       const gradient = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, glowRadius)
-      gradient.addColorStop(0, `rgba(0, 240, 255, ${glowAlpha})`)
-      gradient.addColorStop(1, 'rgba(0, 240, 255, 0)')
+      gradient.addColorStop(0, `rgba(0, 255, 136, ${glowAlpha})`)
+      gradient.addColorStop(1, 'rgba(0, 255, 136, 0)')
       ctx.beginPath()
       ctx.arc(mouse.x, mouse.y, glowRadius, 0, Math.PI * 2)
       ctx.fillStyle = gradient

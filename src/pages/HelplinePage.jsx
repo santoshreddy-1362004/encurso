@@ -13,7 +13,7 @@ const faqs = [
   { q: 'Can I participate in multiple events?', a: 'Yes! You can register for multiple events as long as the timings don\'t overlap.' },
   { q: 'Is accommodation provided?', a: 'Yes, if you select the Basic + Food + Accommodation package during registration.' },
   { q: 'Will certificates be provided?', a: 'Yes, participation and winner certificates will be provided for all events and workshops.' },
-  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2K26 is open to students from all colleges across India.' },
+  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2026² is open to students from all colleges across India.' },
 ]
 
 export default function HelplinePage() {
@@ -31,10 +31,10 @@ export default function HelplinePage() {
           <h2 className="hl-section-title">🔧 Workshop Coordinators</h2>
           <div className="contacts-grid">
             {workshopCoordinators.map((c, i) => (
-              <div className="contact-card" key={`ws-${i}`} style={{ background: 'rgba(0, 240, 255, 0.05)', padding: '1.2rem', borderRadius: '12px', border: '1px solid rgba(0, 240, 255, 0.2)' }}>
-                <div className="contact-role" style={{ color: '#00f0ff', fontWeight: 'bold', marginBottom: '0.5rem' }}>{c.track}</div>
-                <div className="contact-name" style={{ fontSize: '1.1rem', marginBottom: '0.5rem' }}>{c.name}</div>
-                <a href={`tel:${c.phone}`} className="contact-phone" style={{ color: '#fff', textDecoration: 'none', fontSize: '0.9rem' }}>
+              <div className="contact-card" key={c.phone}>
+                <div className="contact-role">{c.track}</div>
+                <div className="contact-name">{c.name}</div>
+                <a href={`tel:${c.phone}`} className="contact-phone">
                   📞 {c.phone}
                 </a>
               </div>

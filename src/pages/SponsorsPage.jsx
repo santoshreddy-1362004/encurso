@@ -27,7 +27,7 @@ const sponsors = [
     name: 'Mr. KV Ramana',
     fullName: 'Deputy Executive Engineer, AP TRANSCO, Kakinada',
     description: 'Alumni Sponsor',
-    logoImg: '/5.jpg.jpeg' // Swapped with YES BANK
+    logoImg: '/5.jpg.jpeg'
   },
   {
     name: 'Sri. Rama Koteswar Rao',
@@ -44,11 +44,6 @@ const sponsors = [
     name: 'JNTUK EEE Alumni',
     description: 'Supporting the next generation of electrical engineers.',
     logoImg: '/8.jpg.jpeg' // Adjust if this image is not EEE Alumni
-  },
-  {
-    name: 'YES BANK',
-    description: 'Financial Partner',
-    logoImg: '/9.jpg.jpeg' // Swapped with KV Ramana
   }
 ]
 

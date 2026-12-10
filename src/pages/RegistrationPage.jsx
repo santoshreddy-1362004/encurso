@@ -8,7 +8,7 @@ export default function RegistrationPage() {
           Registration <span className="electric-text">Process</span>
         </h1>
         <p className="page-subtitle">
-          Follow the steps below to secure your spot at ENCURSO 2K26.
+          Follow the steps below to secure your spot at ENCURSO 2026².
         </p>
       </div>
 
@@ -28,7 +28,7 @@ export default function RegistrationPage() {
           </div>
 
           <p className="reg-step-text">
-            Participants must first complete the basic registration by selecting one of the available options:
+            Complete the basic registration for <strong className="reg-highlight">₹99</strong>. This provides the ENCURSO ID required for workshop and event registrations.
           </p>
           <ul className="reg-options-list">
             <li className="reg-option-item">✅ Basic</li>
@@ -60,7 +60,7 @@ export default function RegistrationPage() {
             Event &amp; Workshop Registration
           </h2>
           <p className="reg-step-text">
-            Using the provided ENCURSO ID, participants can then register for their desired workshops and events of interest.
+            Using the provided ENCURSO ID, participants can then register for their desired workshops and events of interest. Workshop and event registration amounts are separate and are shown with their respective registrations.
           </p>
         </div>
       </div>

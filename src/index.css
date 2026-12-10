@@ -35,7 +35,14 @@ html {
 
 body {
   font-family: var(--font-body);
-  background: var(--dark-bg);
+  background-color: var(--dark-bg);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.06)),
+    url('/image%20copy%208.png');
+  background-position: center, center;
+  background-size: cover, cover;
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat, no-repeat;
   color: var(--text-primary);
   overflow-x: hidden;
   line-height: 1.6;
@@ -60,17 +67,12 @@ img {
   backface-visibility: hidden;
 }
 
-::-webkit-scrollbar {
-  width: 8px;
+html {
+  scrollbar-width: none;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--darker-bg);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--electric-blue);
-  border-radius: 4px;
+html::-webkit-scrollbar {
+  display: none;
 }
 
 ::selection {

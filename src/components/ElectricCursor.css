@@ -7,3 +7,9 @@
   z-index: 9999;
   pointer-events: none;
 }
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .electric-cursor-canvas {
+    display: none;
+  }
+}

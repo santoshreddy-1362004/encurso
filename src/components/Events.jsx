@@ -1,7 +1,6 @@
 import './Events.css'
 
 const events = [
-  { name: 'Circuit Clash', icon: '🔧', desc: 'Design and build circuits under time pressure. Best design wins!', tag: 'Technical' },
   { name: 'Code Surge', icon: '💻', desc: 'Competitive coding with electrical engineering twists and embedded challenges.', tag: 'Coding' },
   { name: 'Robo Volt', icon: '🤖', desc: 'Build robots that navigate electrified obstacle courses autonomously.', tag: 'Robotics' },
   { name: 'Watts Up!', icon: '📝', desc: 'Paper presentation on cutting-edge topics in electrical engineering.', tag: 'Paper' },

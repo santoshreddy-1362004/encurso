@@ -37,8 +37,7 @@
 .footer-logo {
   font-family: var(--font-display);
   font-size: 1.8rem;
-  color: var(--electric-blue);
-  text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+  color: #e8cf72;
   margin-bottom: 12px;
   display: flex;
   align-items: center;

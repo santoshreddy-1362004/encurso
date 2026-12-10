@@ -4,7 +4,9 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  background: radial-gradient(ellipse at center bottom, #0a0a2e 0%, #050510 60%, #020208 100%);
+  background:
+    linear-gradient(rgba(5, 5, 16, 0.45), rgba(5, 5, 16, 0.6)),
+    url('/image%20copy%208.png') center / cover no-repeat;
   padding: 100px 5% 60px;
   overflow: hidden;
 }
@@ -109,52 +111,72 @@
 .hero-date-banner {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   flex-wrap: wrap;
   justify-content: center;
-  padding: 18px 40px;
+  padding: 10px 24px;
   border-radius: 60px;
-  background: linear-gradient(135deg, rgba(0, 240, 255, 0.12), rgba(168, 85, 247, 0.12));
-  border: 1.5px solid rgba(0, 240, 255, 0.4);
-  margin-bottom: 20px;
-  animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both, date-glow-pulse 3s ease-in-out infinite;
-  box-shadow: 0 0 20px rgba(0, 240, 255, 0.15), inset 0 0 20px rgba(0, 240, 255, 0.05);
-}
-
-.date-icon {
-  font-size: 1.6rem;
+  background: rgba(5, 18, 9, 0.82);
+  border: 1px solid rgba(211, 183, 91, 0.5);
+  margin-bottom: 12px;
+  animation: fadeInUp 0.7s ease-out 0.5s both;
 }
 
 .date-text {
   font-family: 'Orbitron', sans-serif;
-  font-size: clamp(1.4rem, 3.5vw, 2.2rem);
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 3px;
-  text-shadow: 0 0 12px rgba(0, 240, 255, 0.6), 0 0 30px rgba(0, 240, 255, 0.25);
+  font-size: clamp(1rem, 2.6vw, 1.65rem);
+  font-weight: 700;
+  color: #f0d981;
+  letter-spacing: 1.5px;
 }
 
 .date-divider {
-  color: rgba(0, 240, 255, 0.3);
-  font-size: 1.5rem;
+  color: rgba(211, 183, 91, 0.55);
+  font-size: 1.1rem;
 }
 
 .date-days {
   font-family: 'Rajdhani', sans-serif;
-  font-size: 1.1rem;
-  color: var(--electric-blue);
+  font-size: 0.95rem;
+  color: rgba(242, 232, 198, 0.85);
   letter-spacing: 1px;
 }
 
-@keyframes date-glow-pulse {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(0, 240, 255, 0.15), inset 0 0 20px rgba(0, 240, 255, 0.05);
-    border-color: rgba(0, 240, 255, 0.4);
-  }
-  50% {
-    box-shadow: 0 0 35px rgba(0, 240, 255, 0.3), inset 0 0 30px rgba(0, 240, 255, 0.08);
-    border-color: rgba(0, 240, 255, 0.7);
-  }
+.hero-countdown {
+  display: inline-flex;
+  justify-content: center;
+  gap: clamp(8px, 2vw, 18px);
+  margin-bottom: 18px;
+  color: #f0d981;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 48px;
+  padding: 4px 8px;
+  border: 1px solid rgba(211, 183, 91, 0.28);
+  border-radius: 8px;
+  background: rgba(5, 18, 9, 0.74);
+}
+
+.countdown-unit strong {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.countdown-unit > span {
+  color: rgba(242, 232, 198, 0.72);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.countdown-live {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.95rem;
 }
 
 .hero-symposium {
@@ -192,43 +214,10 @@
 
 .title-line-1 {
   display: block;
-  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  font-size: clamp(2.3rem, 6.5vw, 5rem);
   font-weight: 900;
-}
-
-/* Electric current flowing through ENCURSO letters */
-.encurso-current {
-  display: inline-flex;
-}
-
-.current-letter {
-  display: inline-block;
-  color: #fff;
-  position: relative;
-  animation: currentFlow 2.8s ease-in-out infinite;
-  will-change: color, text-shadow, filter;
-}
-
-@keyframes currentFlow {
-  0%, 100% {
-    color: rgba(255, 255, 255, 0.85);
-    text-shadow: 0 0 4px rgba(0, 240, 255, 0.1);
-    filter: brightness(1);
-  }
-  15% {
-    color: #00f0ff;
-    text-shadow:
-      0 0 8px rgba(0, 240, 255, 0.6),
-      0 0 20px rgba(0, 240, 255, 0.4),
-      0 0 40px rgba(0, 100, 255, 0.25),
-      0 0 60px rgba(0, 100, 255, 0.1);
-    filter: brightness(1.4);
-  }
-  30% {
-    color: rgba(255, 255, 255, 0.85);
-    text-shadow: 0 0 4px rgba(0, 240, 255, 0.1);
-    filter: brightness(1);
-  }
+  color: #b7f7a7;
+  text-shadow: 0 0 12px rgba(90, 255, 110, 0.5);
 }
 
 .title-line-2 {
@@ -236,25 +225,14 @@
 }
 
 .year-text {
-  font-size: clamp(2rem, 6vw, 5rem);
+  font-size: clamp(1.8rem, 5.6vw, 4.6rem);
   font-weight: 700;
-  background: linear-gradient(135deg, var(--electric-yellow), #ff6b00, var(--electric-yellow));
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: gradient-shift 4s ease-in-out infinite;
-  filter: drop-shadow(0 0 20px rgba(250, 204, 21, 0.3));
-}
-
-@keyframes gradient-shift {
-  0%, 100% { background-position: 0% center; }
-  50% { background-position: 200% center; }
+  color: #f0d981;
 }
 
 .hero-tagline {
   font-family: var(--font-accent);
-  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+  font-size: clamp(1rem, 2.3vw, 1.45rem);
   color: var(--text-secondary);
   margin-bottom: 20px;
   letter-spacing: 2px;
@@ -267,13 +245,12 @@
 }
 
 .highlight-word {
-  color: var(--electric-blue);
+  color: #e8cf72;
   font-weight: 700;
-  text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
 }
 
 .hero-description {
-  font-size: 1.1rem;
+  font-size: 1.02rem;
   color: var(--text-secondary);
   max-width: 650px;
   margin: 0 auto 40px;
@@ -419,6 +396,28 @@
 }
 
 @media (max-width: 768px) {
+  .hero-date-banner {
+    gap: 6px;
+    padding: 8px 14px;
+  }
+
+  .date-text {
+    letter-spacing: 0.5px;
+  }
+
+  .hero-countdown {
+    gap: 6px;
+  }
+
+  .countdown-unit {
+    min-width: 42px;
+    padding: 4px 6px;
+  }
+
+  .countdown-unit strong {
+    font-size: 1rem;
+  }
+
   .hero-stats {
     gap: 20px;
   }
@@ -436,6 +435,16 @@
   .hero-dept-presents {
     font-size: 0.68rem;
     letter-spacing: 1.5px;
+  }
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .lightning-canvas {
+    display: none;
+  }
+
+  .hero-grid-overlay {
+    animation: none;
   }
 }
 

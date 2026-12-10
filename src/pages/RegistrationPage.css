@@ -28,12 +28,27 @@
 .registration-steps-container {
   max-width: 800px;
   margin: 0 auto;
-  background: rgba(10, 10, 30, 0.6);
+  position: relative;
+  background: rgba(5, 18, 9, 0.94);
   padding: 3rem;
-  border-radius: 16px;
-  border: 1px solid rgba(0, 240, 255, 0.2);
-  box-shadow: 0 0 30px rgba(0, 240, 255, 0.08);
-  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  border: 1px solid rgba(211, 183, 91, 0.48);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+.registration-steps-container::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(125deg, rgba(207, 183, 95, 0.08), transparent 46%);
+  pointer-events: none;
+}
+
+.registration-steps-container > * {
+  position: relative;
+  z-index: 1;
 }
 
 .reg-step {
@@ -53,7 +68,7 @@
 }
 
 .reg-step-title {
-  color: #00f0ff;
+  color: #e8cf72;
   font-family: 'Orbitron', sans-serif;
   margin: 0;
   font-size: 1.6rem;
@@ -63,8 +78,8 @@
 }
 
 .reg-step-number {
-  background: #00f0ff;
-  color: #0a1a2f;
+  background: #e8cf72;
+  color: #10150b;
   border-radius: 50%;
   width: 35px;
   height: 35px;
@@ -118,10 +133,10 @@
 
 .reg-option-item {
   padding: 0.8rem 1rem;
-  background: rgba(0, 240, 255, 0.05);
+  background: rgba(179, 145, 46, 0.1);
   margin-bottom: 0.5rem;
   border-radius: 8px;
-  border-left: 3px solid #00f0ff;
+  border-left: 3px solid #e8cf72;
   color: #e0e0e0;
   font-family: 'Rajdhani', sans-serif;
   font-size: 1.1rem;
@@ -130,7 +145,7 @@
 
 .reg-option-item:hover {
   transform: translateX(5px);
-  background: rgba(0, 240, 255, 0.08);
+  background: rgba(179, 145, 46, 0.18);
 }
 
 .reg-links {
@@ -141,8 +156,8 @@
 
 .main-reg-btn {
   display: inline-block;
-  background: #00f0ff;
-  color: #0a1a2f;
+  background: #e8cf72;
+  color: #10150b;
   padding: 1rem 2.5rem;
   border-radius: 50px;
   font-size: 1.1rem;
@@ -151,27 +166,27 @@
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 1px;
-  box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.24);
   transition: all 0.3s;
 }
 
 .main-reg-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 30px rgba(0, 240, 255, 0.6);
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.38);
 }
 
 .reg-info-box {
   padding: 1rem;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(179, 145, 46, 0.08);
   border-radius: 8px;
-  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border: 1px dashed rgba(211, 183, 91, 0.38);
   color: rgba(255, 255, 255, 0.7);
   font-family: 'Rajdhani', sans-serif;
   font-size: 1.05rem;
 }
 
 .reg-highlight {
-  color: #00f0ff;
+  color: #e8cf72;
 }
 
 /* Mobile Responsiveness */

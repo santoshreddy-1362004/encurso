@@ -1,23 +1,32 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useRouteTransition } from './RouteTransitionProvider'
 import './Hero.css'
 
-function isPlainLeftClick(event) {
-  return (
-    event.button === 0 &&
-    !event.metaKey &&
-    !event.altKey &&
-    !event.ctrlKey &&
-    !event.shiftKey
-  )
+const FEST_START_TIMESTAMP = Date.parse('2026-12-22T08:00:00+05:30')
+
+function getCountdown() {
+  const remaining = Math.max(0, FEST_START_TIMESTAMP - Date.now())
+
+  return {
+    days: Math.floor(remaining / 86400000),
+    hours: Math.floor((remaining % 86400000) / 3600000),
+    minutes: Math.floor((remaining % 3600000) / 60000),
+    seconds: Math.floor((remaining % 60000) / 1000),
+  }
 }
 
 export default function Hero() {
   const canvasRef = useRef(null)
-  const { startRouteTransition, isTransitioning } = useRouteTransition()
+  const [countdown, setCountdown] = useState(getCountdown)
 
   useEffect(() => {
+    if (
+      window.matchMedia('(pointer: coarse)').matches ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return undefined
+    }
+
     const canvas = canvasRef.current
     const ctx = canvas.getContext('2d')
     let animationId
@@ -105,22 +114,13 @@ export default function Hero() {
     }
   }, [])
 
-  const handleHeroRouteChange = (event, path) => {
-    if (!isPlainLeftClick(event)) {
-      return
-    }
+  useEffect(() => {
+    const intervalId = window.setInterval(() => {
+      setCountdown(getCountdown())
+    }, 1000)
 
-    if (isTransitioning) {
-      event.preventDefault()
-      return
-    }
-
-    const started = startRouteTransition(path)
-
-    if (started) {
-      event.preventDefault()
-    }
-  }
+    return () => window.clearInterval(intervalId)
+  }, [])
 
   return (
     <section id="hero" className="hero">
@@ -133,17 +133,35 @@ export default function Hero() {
         </div>
         <h1 className="hero-title">
           <span className="title-line-1">
-            <span className="encurso-current">{'ENCURSO'.split('').map((ch, i) => <span key={i} className="current-letter" style={{ animationDelay: `${i * 0.15}s` }}>{ch}</span>)}</span>
+            ENCURSO
           </span>
           <span className="title-line-2">
-            <span className="year-text">2K26</span>
+            <span className="year-text">2026²</span>
           </span>
         </h1>
         <div className="hero-date-banner">
-          <span className="date-icon">📅</span>
-          <span className="date-text">March 28 & 29, 2026</span>
+          <span className="date-text">December 22 & 23, 2026</span>
           <span className="date-divider">|</span>
           <span className="date-days">2 Days of Electrifying Action</span>
+        </div>
+        <div className="hero-countdown" role="timer" aria-live="off">
+          {countdown.days === 0 && countdown.hours === 0 && countdown.minutes === 0 && countdown.seconds === 0 ? (
+            <span className="countdown-live">The festival is live</span>
+          ) : (
+            <>
+              {[
+                ['Days', countdown.days],
+                ['Hours', countdown.hours],
+                ['Minutes', countdown.minutes],
+                ['Seconds', countdown.seconds],
+              ].map(([label, value]) => (
+                <span className="countdown-unit" key={label}>
+                  <strong>{String(value).padStart(2, '0')}</strong>
+                  <span>{label}</span>
+                </span>
+              ))}
+            </>
+          )}
         </div>
         <p className="hero-symposium">A National Level Technical Symposium</p>
         <p className="hero-venue">📍 JNTUK University College of Engineering — EEE Department, Kakinada</p>
@@ -157,17 +175,17 @@ export default function Hero() {
 
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5rem' }}>
           <div className="registration-tag-bounce" style={{ background: 'rgba(255, 51, 51, 0.15)', border: '1px solid #ff3333', color: '#ffaaaa', padding: '0.8rem 1.5rem', borderRadius: '50px', fontWeight: 'bold', fontSize: '0.95rem', boxShadow: '0 0 15px rgba(255,51,51,0.4)', textTransform: 'uppercase', letterSpacing: '1px', textAlign: 'center' }}>
-            🚨 Registrations are open Register fast before 28th March 🚨
+            🚨 Registrations close before 20 December 🚨
           </div>
-          <Link to="/register" className="btn-primary" style={{ padding: '1rem 3rem', fontSize: '1.2rem', background: '#00f0ff', color: '#0a1a2f', textDecoration: 'none', borderRadius: '50px', fontWeight: 'bold', boxShadow: '0 0 20px rgba(0,240,255,0.4)', transition: 'all 0.3s' }} onClick={event => handleHeroRouteChange(event, '/register')}>
+          <Link to="/register" className="btn-primary" style={{ padding: '1rem 3rem', fontSize: '1.2rem', background: '#00f0ff', color: '#0a1a2f', textDecoration: 'none', borderRadius: '50px', fontWeight: 'bold', boxShadow: '0 0 20px rgba(0,240,255,0.4)', transition: 'all 0.3s' }}>
             Register Now ⚡
           </Link>
           <div className="hero-buttons">
-            <Link to="/events" className="btn-primary" onClick={event => handleHeroRouteChange(event, '/events')}>
+            <Link to="/events" className="btn-primary">
               <span className="btn-text">Explore Events</span>
               <span className="btn-spark" />
             </Link>
-            <Link to="/workshops" className="btn-primary" onClick={event => handleHeroRouteChange(event, '/workshops')}>
+            <Link to="/workshops" className="btn-primary">
               <span className="btn-text">Explore Workshops</span>
               <span className="btn-spark" />
             </Link>
@@ -175,7 +193,7 @@ export default function Hero() {
         </div>
         <div className="hero-stats">
           <div className="stat-item">
-            <span className="stat-number electric-text">8</span>
+            <span className="stat-number electric-text">4</span>
             <span className="stat-label">Events</span>
           </div>
           <div className="stat-divider" />

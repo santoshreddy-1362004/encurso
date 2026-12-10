@@ -44,50 +44,14 @@ const events = [
     registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSc-BMzVt6Dnl8gjQ5TOz4s0G6K_8Ku8kWCLVzl2ICWy8SQ-og/viewform?usp=dialog',
   },
   {
-    name: 'Circuit Clash',
-    icon: '⚡',
-    img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80',
-    desc: 'A technical event designed to test participants\' understanding of electrical principles and their ability to analyze and solve circuit-related problems.',
-    tag: 'Technical',
-    category: 'Technical',
-    prize: '₹1,500',
-    entryFee: '₹599 / team',
-    team: '2-3 members',
-    evaluation: [
-      'Conceptual Knowledge – Understanding of electrical fundamentals',
-      'Problem-Solving Skills – Accuracy and efficiency in solving circuits',
-      'Time Management – Ability to complete tasks within the given time',
-      'Analytical Thinking – Logical approach to circuit analysis',
-    ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfRmwo145el-AXK_9NW_jc_ENFHS8MQyu87pW8zFVubeMoLAQ/viewform?usp=publish-editor',
-  },
-  {
-    name: 'Poster Presentation',
-    icon: '🖼️',
-    img: '/poster.png',
-    desc: 'Transform your ideas into impactful visuals by presenting research, innovations, and technical concepts through creative posters.',
-    tag: 'Technical',
-    category: 'Technical',
-    prize: '₹1,000 / team',
-    entryFee: '₹199 / team',
-    team: '1-2 members',
-    evaluation: [
-      'Content Clarity – Relevance and accuracy of information',
-      'Creativity – Visual appeal and originality',
-      'Presentation Skills – Explanation and confidence',
-      'Design – Layout, organization, and readability',
-    ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdb1qdSveEjtaLsujNpbo6dzNx4I2Qyp0YFsKo0tsjymVMT8g/viewform?usp=publish-editor',
-  },
-  {
     name: 'Watt-a-Quiz',
     icon: '❓',
     img: '/quiz.png',
     desc: 'A challenging technical quiz event designed to test participants\' knowledge in core engineering and technology domains.',
     tag: 'Technical',
     category: 'Technical',
-    prize: '₹2,000',
-    entryFee: '₹499 / team',
+    prize: '₹1,500 cash',
+    entryFee: '₹500 / team',
     team: '2-3 members',
     evaluation: [
       'Technical Knowledge – Depth and accuracy of engineering concepts',
@@ -100,7 +64,7 @@ const events = [
   {
     name: 'Photography Contest',
     icon: '📸',
-    img: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80',
+    img: '/image%20copy%209.png',
     desc: 'Capture stunning moments and express creativity through photography. Let your photos tell a compelling story.',
     tag: 'Non-Technical',
     category: 'Non-Technical',
@@ -114,42 +78,6 @@ const events = [
       'Technical Quality – Clarity and overall image quality',
     ],
     registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSclCodiN-sCYRIYBD0j2fxMcFRaM2U3ezRatOYxesDNOCq8Fg/viewform?usp=publish-editor',
-  },
-  {
-    name: 'Treasure Hunt',
-    icon: '🗺️',
-    img: '/treasure.png',
-    desc: 'A thrilling event where participants follow clues, solve puzzles, and race against time to find the hidden treasure.',
-    tag: 'Non-Technical',
-    category: 'Non-Technical',
-    prize: '₹500',
-    entryFee: '₹50 / person',
-    team: '2-4 members',
-    evaluation: [
-      'Problem-Solving – Ability to decode clues',
-      'Teamwork – Coordination among team members',
-      'Speed & Accuracy – Completing tasks efficiently',
-      'Strategy – Planning and decision-making',
-    ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSeBXkS1p4ymEP-pwKavgGTAfMn6bketwXCM7dSdUGeNommWSw/viewform?usp=publish-editor',
-  },
-  {
-    name: 'Reel Contest',
-    icon: '🎬',
-    img: '/reel.png',
-    desc: 'Showcase your creativity and storytelling skills through short-form videos. Create engaging and impactful reels.',
-    tag: 'Non-Technical',
-    category: 'Non-Technical',
-    prize: '₹700',
-    entryFee: '₹99',
-    team: 'Individual',
-    evaluation: [
-      'Creativity – Originality of the concept',
-      'Content Quality – Relevance and engagement',
-      'Editing Skills – Transitions, effects, and presentation',
-      'Storytelling – Clarity and impact of the message',
-    ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfyyWIUKDvXXIkW3iQCmrgb-6ZLJFJdgD9kmino6e1lczscHw/viewform?usp=publish-editor',
   },
 ]
 
@@ -173,8 +101,8 @@ export default function EventsPage() {
         <h1 className="page-title">
           <span className="electric-text">Electrifying</span> Events
         </h1>
-        <div className="page-date-badge">📅 March 28 & 29, 2026</div>
-        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2K26.</p>
+        <div className="page-date-badge">📅 December 22 & 23, 2026</div>
+        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2026².</p>
       </div>
 
       <div className="events-filter">
@@ -183,24 +111,17 @@ export default function EventsPage() {
             className={`filter-tag ${filter === tag ? 'active' : ''}`} 
             key={tag}
             onClick={() => setFilter(tag)}
-            style={{ 
-              background: filter === tag ? 'var(--neon-blue)' : 'rgba(255,255,255,0.05)',
-              color: filter === tag ? '#000' : '#fff',
-              border: 'none',
-              cursor: 'pointer',
-              fontWeight: filter === tag ? 'bold' : 'normal'
-            }}
           >
             {tag}
           </button>
         ))}
       </div>
 
-      <div className="events-page-grid">
+      <div className={`events-page-grid${filteredEvents.length === 1 ? ' single-event' : ''}`}>
         {filteredEvents.map((event, i) => (
-          <div className={`ep-card spark-border${expandedIndex === i ? ' ep-card-expanded' : ''}`} key={i} style={{ animationDelay: `${i * 0.08}s` }}>
+          <div className={`ep-card${expandedIndex === i ? ' ep-card-expanded' : ''}`} key={event.name}>
             <div className="ep-card-img">
-              <img src={event.img} alt={event.name} loading="lazy" />
+              <img src={event.img} alt={event.name} decoding="async" />
               <span className="ep-tag">{event.tag}</span>
             </div>
             <div className="ep-card-body">
@@ -209,7 +130,7 @@ export default function EventsPage() {
               <div className="ep-details">
                 <div className="ep-detail"><span className="ep-label">Prize</span><span className="ep-value">{event.prize}</span></div>
                 <div className="ep-detail"><span className="ep-label">Team</span><span className="ep-value">{event.team}</span></div>
-                {event.entryFee && <div className="ep-detail"><span className="ep-label">Entry Fee</span><span className="ep-value" style={{color: '#39ff14'}}>{event.entryFee}</span></div>}
+                {event.entryFee && <div className="ep-detail"><span className="ep-label">Entry Fee</span><span className="ep-value">{event.entryFee}</span></div>}
               </div>
               <div className="ep-btn-group">
                 <a
@@ -226,18 +147,18 @@ export default function EventsPage() {
                 </button>
               </div>
               {expandedIndex === i && (
-                <div className="ep-expanded-details" style={{marginTop:'1rem',background:'#0a1a2f',padding:'1rem',borderRadius:'8px'}}>
+                <div className="ep-expanded-details" style={{marginTop:'1rem',background:'rgba(5, 18, 9, 0.98)',border:'1px solid rgba(211, 183, 91, 0.35)',padding:'1rem',borderRadius:'8px'}}>
                   <strong>Team:</strong> {event.team}<br/>
                   <strong>Description:</strong> {event.desc}
                   {event.evaluation && (
                     <div style={{marginTop:'0.8rem'}}>
-                      <strong style={{color:'#00f0ff'}}>📋 Evaluation Criteria:</strong>
+                      <strong style={{color:'#e8cf72'}}>📋 Evaluation Criteria:</strong>
                       <ul style={{marginTop:'0.4rem',paddingLeft:'1.2rem',color:'rgba(255,255,255,0.8)'}}>
                         {event.evaluation.map((c, j) => <li key={j} style={{marginBottom:'0.3rem'}}>{c}</li>)}
                       </ul>
                     </div>
                   )}
-                  <p style={{marginTop:'0.5rem'}}><a href={event.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#00f0ff'}}>Register for this event</a></p>
+                  <p style={{marginTop:'0.5rem'}}><a href={event.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72'}}>Register for this event</a></p>
                 </div>
               )}
             </div>
@@ -247,20 +168,20 @@ export default function EventsPage() {
       <Modal open={modalEvent !== null} onClose={() => setModalEvent(null)}>
         {modalEvent !== null && (
           <div>
-            <h2 style={{color:'#00f0ff'}}>{modalEvent.icon} {modalEvent.name}</h2>
+            <h2 style={{color:'#e8cf72'}}>{modalEvent.icon} {modalEvent.name}</h2>
             <img src={modalEvent.img} alt={modalEvent.name} style={{width:'100%',borderRadius:'8px',marginBottom:'1rem'}} />
             <p>{modalEvent.desc}</p>
             <strong>Team:</strong> {modalEvent.team}<br/>
             {modalEvent.entryFee && <><strong style={{color: '#39ff14'}}>Entry Fee:</strong> <span style={{color: '#39ff14'}}>{modalEvent.entryFee}</span><br/></>}
             {modalEvent.evaluation && (
               <div style={{marginTop:'1rem'}}>
-                <strong style={{color:'#00f0ff'}}>📋 Evaluation Criteria:</strong>
+                <strong style={{color:'#e8cf72'}}>📋 Evaluation Criteria:</strong>
                 <ul style={{marginTop:'0.4rem',paddingLeft:'1.2rem',color:'rgba(255,255,255,0.85)'}}>
                   {modalEvent.evaluation.map((c, j) => <li key={j} style={{marginBottom:'0.3rem'}}>{c}</li>)}
                 </ul>
               </div>
             )}
-            <a href={modalEvent.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#00f0ff',fontWeight:'bold',marginTop:'1rem',display:'inline-block'}}>Register Now ⚡</a>
+            <a href={modalEvent.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72',fontWeight:'bold',marginTop:'1rem',display:'inline-block'}}>Register Now ⚡</a>
           </div>
         )}
       </Modal>

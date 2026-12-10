@@ -4,7 +4,7 @@ const timelineData = [
   { time: '8:00 AM', event: 'Registration & Welcome Kit', icon: '📋', desc: 'Check-in at the main gate, collect ID badges and welcome kits.' },
   { time: '9:00 AM', event: 'Inauguration Ceremony', icon: '🎤', desc: 'Opening ceremony with chief guest address, lamp lighting, and keynote speech.' },
   { time: '9:45 AM', event: 'Workshops Begin', icon: '🔬', desc: 'All 6 parallel workshops kick off in their respective labs.' },
-  { time: '10:00 AM', event: 'Technical Events — Round 1', icon: '⚡', desc: 'Circuit Clash, Code Surge, and Grid Wars begin simultaneously.' },
+  { time: '10:00 AM', event: 'Technical Events — Round 1', icon: '⚡', desc: 'Technical events begin in parallel.' },
   { time: '11:30 AM', event: 'Tea Break & Networking', icon: '☕', desc: 'Refreshments and networking session at the electric lounge.' },
   { time: '12:00 PM', event: 'Robo Volt & EV Rally', icon: '🤖', desc: 'Robotics arena opens. EV Rally qualifying rounds start on the track.' },
   { time: '1:00 PM', event: 'Lunch Break', icon: '🍽️', desc: 'Lunch at the main dining hall. Food stalls open for all.' },
@@ -24,8 +24,8 @@ export default function TimelinePage() {
         <h1 className="page-title">
           <span className="electric-text">Event</span> Timeline
         </h1>
-        <div className="page-date-badge">📅 March 28 & 29, 2026</div>
-        <p className="page-subtitle">Your complete schedule for ENCURSO 2K26 — plan your day, don't miss a spark!</p>
+        <div className="page-date-badge">📅 December 22 & 23, 2026</div>
+        <p className="page-subtitle">Your complete schedule for ENCURSO 2026² — plan your day, don't miss a spark!</p>
       </div>
 
       <div className="timeline-container">

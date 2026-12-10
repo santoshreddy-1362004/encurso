@@ -4,7 +4,6 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import ElectricParticles from './components/ElectricParticles'
 import ElectricCursor from './components/ElectricCursor'
-import { RouteTransitionProvider } from './components/RouteTransitionProvider'
 import HomePage from './pages/HomePage'
 import EventsPage from './pages/EventsPage'
 import WorkshopsPage from './pages/WorkshopsPage'
@@ -53,24 +52,22 @@ function AppContent() {
   }, [])
 
   return (
-    <RouteTransitionProvider>
-      <div className="app">
-        <ElectricCursor />
-        <ElectricParticles />
-        <Navbar />
-        <main>
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/events" element={<EventsPage />} />
-            <Route path="/workshops" element={<WorkshopsPage />} />
-            <Route path="/register" element={<RegistrationPage />} />
-            <Route path="/sponsors" element={<SponsorsPage />} />
-            <Route path="/helpline" element={<HelplinePage />} />
-          </Routes>
-        </main>
-        <Footer />
-      </div>
-    </RouteTransitionProvider>
+    <div className="app">
+      <ElectricCursor />
+      <ElectricParticles />
+      <Navbar />
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/events" element={<EventsPage />} />
+          <Route path="/workshops" element={<WorkshopsPage />} />
+          <Route path="/register" element={<RegistrationPage />} />
+          <Route path="/sponsors" element={<SponsorsPage />} />
+          <Route path="/helpline" element={<HelplinePage />} />
+        </Routes>
+      </main>
+      <Footer />
+    </div>
   )
 }
 

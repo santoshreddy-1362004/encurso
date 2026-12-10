@@ -9,7 +9,7 @@ const workshops = [
     subtitle: 'Design, control, and experience UAV systems',
     img: '/image copy.png',
     instructor: 'Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kurnool',
-    duration: '2 Days (Mar 28-29)',
+    duration: '2 Days (Dec 22-23)',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Get a real-time experience of drone technology by understanding how UAV systems are designed and operated. This hands-on workshop includes live demonstrations and practical sessions covering drone design, flight control, and basic operations. Participants will also explore real-world applications in aerial robotics and autonomous systems, gaining insight into one of the fastest-growing technologies.',
     topics: ['Drone Assembly', 'Flight Control', 'Aerial Robotics', 'Hands-on Flying'],
@@ -23,7 +23,7 @@ const workshops = [
     subtitle: 'Powering the future of smart mobility',
     img: '/image copy 2.png',
     instructor: 'EVRETRON ENERGIES INDIA PRIVATE LIMITED, Hyderabad',
-    duration: '2 Days (Mar 28-29)',
+    duration: '2 Days (Dec 22-23)',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Gain practical insight into the rapidly evolving world of Electric Vehicles in this hands-on workshop. Understand EV design, battery technology, motors, and charging infrastructure through live demonstrations and interactive sessions. Explore real-world concepts like energy management and sustainable transportation while developing skills relevant to the growing EV industry.',
     topics: ['EV Architecture', 'Battery Management', 'Motor Control', 'Charging Infrastructure'],
@@ -37,7 +37,7 @@ const workshops = [
     subtitle: 'Build, program, and control real-time embedded systems',
     img: '/image copy 3.png',
     instructor: 'Effectronic Systems Pvt Ltd, Amaravati.',
-    duration: '2 Days (Mar 28-29)',
+    duration: '2 Days (Dec 22-23)',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Gain hands-on experience with STM32 microcontrollers and dive into the fundamentals of embedded system design. This workshop focuses on ARM Cortex-M architecture and bare-metal (register-level) programming, where participants will learn to configure GPIO, interrupts, and timers while developing basic hardware control applications through practical experiments.',
     topics: ['STM32 Architecture', 'GPIO & Peripherals', 'Firmware Development', 'RTOS Basics'],
@@ -65,20 +65,20 @@ export default function WorkshopsPage() {
 
       <div className="workshops-grid">
         {workshops.map((w, i) => (
-          <div className={`ws-card${expandedIndex === i ? ' ws-card-expanded' : ''}`} key={i} style={{ animationDelay: `${i * 0.1}s` }}>
+          <div className={`ws-card${expandedIndex === i ? ' ws-card-expanded' : ''}`} key={w.title}>
             <div className="ws-card-img">
-              <img src={w.img} alt={w.title} loading="lazy" />
+              <img src={w.img} alt={w.title} decoding="async" />
             </div>
             <div className="ws-card-body">
               <h3 className="ws-title">{w.title}</h3>
-              <p style={{ color: '#00f0ff', marginBottom: '0.8rem', fontSize: '0.9rem', fontStyle: 'italic' }}>{w.subtitle}</p>
+              <p style={{ color: '#e8cf72', marginBottom: '0.8rem', fontSize: '0.9rem', fontStyle: 'italic' }}>{w.subtitle}</p>
               <p className="ws-desc" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{w.desc}</p>
               <div className="ws-meta">
                 <span className="ws-instructor" title={w.instructor} style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: '140px' }}>👤 {w.instructor}</span>
                 <span className="ws-duration">⏱️ {w.duration}</span>
               </div>
-              <div style={{ margin: '1rem 0', padding: '0.8rem', background: 'rgba(0, 240, 255, 0.1)', border: '1px solid rgba(0, 240, 255, 0.3)', borderRadius: '8px', color: '#fff', fontSize: '0.9rem', textAlign: 'center' }}>
-                💰 <strong style={{ color: '#00f0ff' }}>Pricing:</strong><br/>
+              <div style={{ margin: '1rem 0', padding: '0.8rem', background: 'rgba(179, 145, 46, 0.1)', border: '1px solid rgba(211, 183, 91, 0.35)', borderRadius: '8px', color: '#fff', fontSize: '0.9rem', textAlign: 'center' }}>
+                💰 <strong style={{ color: '#e8cf72' }}>Pricing:</strong><br/>
                 {w.pricing}
               </div>
               <div className="ws-btn-group">
@@ -96,7 +96,7 @@ export default function WorkshopsPage() {
                 </button>
               </div>
               {expandedIndex === i && (
-                <div className="ws-expanded-details" style={{marginTop:'1rem',background:'#0a1a2f',padding:'1rem',borderRadius:'8px', fontSize: '0.9rem'}}>
+                <div className="ws-expanded-details" style={{marginTop:'1rem',background:'rgba(5, 18, 9, 0.98)',border:'1px solid rgba(211, 183, 91, 0.35)',padding:'1rem',borderRadius:'8px', fontSize: '0.9rem'}}>
                   <p style={{marginBottom: '0.5rem'}}>{w.desc}</p>
                   <strong>Topics Covered:</strong>
                   <ul style={{marginBottom: '0.5rem'}}>
@@ -106,7 +106,7 @@ export default function WorkshopsPage() {
                   <p style={{marginBottom: '0.5rem'}}>🎁 <strong>Perks:</strong> {w.perks}</p>
                   {w.note && <p style={{color: '#ff3333', marginBottom: '0.5rem'}}>⚠️ <strong>Note:</strong> {w.note}</p>}
                   <p style={{marginBottom: '0.5rem'}}>📞 <strong>Coordinator:</strong> {w.coordinator}</p>
-                  <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#00f0ff', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>
+                  <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>
                 </div>
               )}
             </div>
@@ -116,11 +116,11 @@ export default function WorkshopsPage() {
       <Modal open={modalIndex !== null} onClose={() => setModalIndex(null)}>
         {modalIndex !== null && (
           <div>
-            <h2 style={{color:'#00f0ff'}}>{workshops[modalIndex].title}</h2>
+            <h2 style={{color:'#e8cf72'}}>{workshops[modalIndex].title}</h2>
             <p style={{ color: '#fff', marginBottom: '1rem', fontStyle: 'italic' }}>{workshops[modalIndex].subtitle}</p>
             <img src={workshops[modalIndex].img} alt={workshops[modalIndex].title} style={{width:'100%',borderRadius:'8px',marginBottom:'1rem'}} />
-            <div style={{ margin: '1rem 0', padding: '1rem', background: '#0a1a2f', border: '1px solid #00f0ff', borderRadius: '8px', color: '#fff', textAlign: 'center', boxShadow: '0 0 10px rgba(0,240,255,0.2)' }}>
-              <strong style={{ color: '#00f0ff', fontSize: '1.2rem' }}>💰 Workshop Pricing</strong><br/><br/>
+            <div style={{ margin: '1rem 0', padding: '1rem', background: 'rgba(5, 18, 9, 0.98)', border: '1px solid rgba(211, 183, 91, 0.45)', borderRadius: '8px', color: '#fff', textAlign: 'center' }}>
+              <strong style={{ color: '#e8cf72', fontSize: '1.2rem' }}>💰 Workshop Pricing</strong><br/><br/>
               <span style={{ fontSize: '1.1rem' }}>{workshops[modalIndex].pricing.split(' | ').map((p, idx) => <span key={idx} style={{display: 'block', margin: '0.3rem 0'}}>{p}</span>)}</span>
             </div>
             <p style={{lineHeight: '1.6', marginBottom: '1rem'}}>{workshops[modalIndex].desc}</p>
@@ -147,7 +147,7 @@ export default function WorkshopsPage() {
               </div>
             )}
             <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-              <a href={workshops[modalIndex].registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0a1a2f', background: '#00f0ff', padding: '1rem 2rem', borderRadius: '50px', fontWeight:'bold', textDecoration: 'none', display: 'inline-block', textTransform: 'uppercase', letterSpacing: '1px'}}>Register Now ⚡</a>
+              <a href={workshops[modalIndex].registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#10150b', background: '#e8cf72', padding: '1rem 2rem', borderRadius: '50px', fontWeight:'bold', textDecoration: 'none', display: 'inline-block', textTransform: 'uppercase', letterSpacing: '1px'}}>Register Now ⚡</a>
             </div>
           </div>
         )}
