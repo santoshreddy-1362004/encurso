@@ -13,7 +13,7 @@ const faqs = [
   { q: 'Can I participate in multiple events?', a: 'Yes! You can register for multiple events as long as the timings don\'t overlap.' },
   { q: 'Is accommodation provided?', a: 'Yes, if you select the Basic + Food + Accommodation package during registration.' },
   { q: 'Will certificates be provided?', a: 'Yes, participation and winner certificates will be provided for all events and workshops.' },
-  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2026 is open to students from all colleges across India.' },
+  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2K26 is open to students from all colleges across India.' },
 ]
 
 export default function HelplinePage() {

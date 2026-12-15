@@ -136,11 +136,11 @@ export default function Hero() {
             ENCURSO
           </span>
           <span className="title-line-2">
-            <span className="year-text">2026</span>
+            <span className="year-text">2K26</span>
           </span>
         </h1>
         <div className="hero-date-banner">
-          <span className="date-text">December 22 & 23, 2026</span>
+          <span className="date-text">December 22 & 23, 2K26</span>
           <span className="date-divider">|</span>
           <span className="date-days">2 Days of Electrifying Action</span>
         </div>

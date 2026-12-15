@@ -9,7 +9,7 @@ export default function RegistrationPage() {
           Registration <span className="electric-text">Process</span>
         </h1>
         <p className="page-subtitle">
-          Follow the steps below to secure your spot at ENCURSO 2026.
+          Follow the steps below to secure your spot at ENCURSO 2K26.
         </p>
       </div>
 

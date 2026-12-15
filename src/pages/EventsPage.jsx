@@ -124,8 +124,8 @@ export default function EventsPage() {
         <h1 className="page-title">
           <span className="electric-text">Electrifying</span> Events
         </h1>
-        <div className="page-date-badge">📅 December 22 & 23, 2026</div>
-        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2026.</p>
+        <div className="page-date-badge">📅 December 22 & 23, 2K26</div>
+        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2K26.</p>
       </div>
 
       <div className="events-filter">

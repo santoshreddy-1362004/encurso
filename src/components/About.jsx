@@ -18,7 +18,7 @@ export default function About() {
         <div className="about-content">
           <div className="about-copy">
             <p>
-              ENCURSO 2026, organized by the Department of Electrical Engineering,
+              ENCURSO 2K26, organized by the Department of Electrical Engineering,
               brings students, academicians, and industry professionals together
               to showcase innovation and technical expertise.
             </p>

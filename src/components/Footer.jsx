@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-main">
           <div className="footer-brand">
             <h2 className="footer-logo">
-              <span className="bolt-icon">⚡</span> ENCURSO <span className="footer-year">2026</span>
+              <span className="bolt-icon">⚡</span> ENCURSO <span className="footer-year">2K26</span>
             </h2>
             <p className="footer-dept">Department of Electrical & Electronics Engineering</p>
             <p className="footer-tagline">Where Innovation Meets Voltage</p>
@@ -54,7 +54,7 @@ export default function Footer() {
         </div>
         <div className="footer-divider" />
         <div className="footer-bottom">
-          <p>© 2026 ENCURSO 2026 — EEE Department. All rights reserved.</p>
+          <p>© 2K26 ENCURSO 2K26 — EEE Department. All rights reserved.</p>
           <p className="made-with">Website built by Santosh Reddy</p>
         </div>
       </div>

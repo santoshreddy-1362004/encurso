@@ -62,7 +62,7 @@ export default function Navbar() {
             <img src="/image.png" alt="JNTUK logo" className="nav-logo-img" />
             <div className="nav-logo-text">
               <span className="logo-text">ENCURSO</span>
-              <span className="logo-year">2026</span>
+              <span className="logo-year">2K26</span>
             </div>
           </NavLink>
 
