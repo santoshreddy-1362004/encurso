@@ -174,9 +174,6 @@ export default function Hero() {
 
 
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5rem' }}>
-          <div className="registration-tag-bounce" style={{ background: 'rgba(255, 51, 51, 0.15)', border: '1px solid #ff3333', color: '#ffaaaa', padding: '0.8rem 1.5rem', borderRadius: '50px', fontWeight: 'bold', fontSize: '0.95rem', boxShadow: '0 0 15px rgba(255,51,51,0.4)', textTransform: 'uppercase', letterSpacing: '1px', textAlign: 'center' }}>
-            🚨 Registrations open today at 5 PM 🚨
-          </div>
           <Link to="/register" className="btn-primary hero-register-btn">
             Register Now ⚡
           </Link>
