@@ -44,42 +44,6 @@ const events = [
     registerUrl: 'https://forms.gle/TwaS1k8jHxB6JHmQ6',
   },
   {
-    name: 'Watt-a-Quiz',
-    icon: '❓',
-    img: '/quiz.png',
-    desc: 'A fun event designed to engage participants in an intellectually stimulating competition that tests their knowledge across various non-technical domains.',
-    tag: 'Non-Technical',
-    category: 'Non-Technical',
-    prize: '₹1,500 cash',
-    entryFee: '₹500 / team',
-    team: '2-3 members',
-    evaluation: [
-      'Technical Knowledge – Depth and accuracy of engineering concepts',
-      'Problem Solving – Ability to apply concepts to solve technical problems',
-      'Speed – Quick and correct responses',
-      'Team Coordination – Collaboration (if team-based)',
-    ],
-    registerUrl: 'https://forms.gle/uHp766f4eEKyw2cx7',
-  },
-  {
-    name: 'Photography Contest',
-    icon: '📸',
-    img: '/image%20copy%209.png',
-    desc: 'Capture stunning moments and express creativity through photography. Let your photos tell a compelling story.',
-    tag: 'Non-Technical',
-    category: 'Non-Technical',
-    prize: '₹500',
-    entryFee: '₹49',
-    team: 'Individual',
-    evaluation: [
-      'Creativity – Uniqueness of the concept',
-      'Composition – Framing, lighting, and focus',
-      'Storytelling – Message conveyed through the image',
-      'Technical Quality – Clarity and overall image quality',
-    ],
-    registerUrl: 'https://forms.gle/V3QFvYBfYTJtLDqT9',
-  },
-  {
     name: 'Esports',
     icon: '🎮',
     img: '/freefire.png',
@@ -102,13 +66,49 @@ const events = [
     ],
     registerUrl: 'https://forms.gle/VHojuRQKvYCKeDAY9',
   },
+  {
+    name: 'Photography Contest',
+    icon: '📸',
+    img: '/image%20copy%209.png',
+    desc: 'Capture stunning moments and express creativity through photography. Let your photos tell a compelling story.',
+    tag: 'Non-Technical',
+    category: 'Non-Technical',
+    prize: '₹500',
+    entryFee: '₹49',
+    team: 'Individual',
+    evaluation: [
+      'Creativity – Uniqueness of the concept',
+      'Composition – Framing, lighting, and focus',
+      'Storytelling – Message conveyed through the image',
+      'Technical Quality – Clarity and overall image quality',
+    ],
+    registerUrl: 'https://forms.gle/V3QFvYBfYTJtLDqT9',
+  },
+  {
+    name: 'Watt-a-Quiz',
+    icon: '❓',
+    img: '/quiz.png',
+    desc: 'A fun event designed to engage participants in an intellectually stimulating competition that tests their knowledge across various non-technical domains.',
+    tag: 'Non-Technical',
+    category: 'Non-Technical',
+    prize: '₹1,500 cash',
+    entryFee: '₹500 / team',
+    team: '2-3 members',
+    evaluation: [
+      'Technical Knowledge – Depth and accuracy of engineering concepts',
+      'Problem Solving – Ability to apply concepts to solve technical problems',
+      'Speed – Quick and correct responses',
+      'Team Coordination – Collaboration (if team-based)',
+    ],
+    registerUrl: 'https://forms.gle/uHp766f4eEKyw2cx7',
+  },
 ]
 
 export default function EventsPage() {
   const [searchParams] = useSearchParams()
   const [modalEvent, setModalEvent] = useState(null)
   const [expandedEventName, setExpandedEventName] = useState(null)
-  const [filter, setFilter] = useState('All')
+  const [filter, setFilter] = useState('Technical')
 
   useEffect(() => {
     const cat = searchParams.get('category')
@@ -117,7 +117,7 @@ export default function EventsPage() {
     }
   }, [searchParams])
 
-  const filteredEvents = filter === 'All' ? events : events.filter(e => e.category === filter)
+  const filteredEvents = events.filter(e => e.category === filter)
   return (
     <div className="events-page">
       <div className="events-page-header">
@@ -129,7 +129,7 @@ export default function EventsPage() {
       </div>
 
       <div className="events-filter">
-        {['All', 'Technical', 'Non-Technical'].map(tag => (
+        {['Technical', 'Non-Technical'].map(tag => (
           <button 
             className={`filter-tag ${filter === tag ? 'active' : ''}`} 
             key={tag}
