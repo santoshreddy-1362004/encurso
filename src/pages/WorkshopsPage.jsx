@@ -73,7 +73,7 @@ export default function WorkshopsPage() {
       </div>
 
       <div className="workshops-grid">
-        {workshops.map(w => (
+        {workshops.map((w, i) => (
           <div className={`ws-card${expandedTitle === w.title ? ' ws-card-expanded' : ''}`} key={w.title}>
             <div className="ws-card-img">
               <img src={w.img} alt={w.title} decoding="async" />
