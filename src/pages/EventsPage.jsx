@@ -107,7 +107,7 @@ const events = [
 export default function EventsPage() {
   const [searchParams] = useSearchParams()
   const [modalEvent, setModalEvent] = useState(null)
-  const [expandedIndex, setExpandedIndex] = useState(null)
+  const [expandedEventName, setExpandedEventName] = useState(null)
   const [filter, setFilter] = useState('All')
 
   useEffect(() => {
@@ -141,8 +141,8 @@ export default function EventsPage() {
       </div>
 
       <div className={`events-page-grid${filteredEvents.length === 1 ? ' single-event' : ''}`}>
-        {filteredEvents.map((event, i) => (
-          <div className={`ep-card${expandedIndex === i ? ' ep-card-expanded' : ''}`} key={event.name}>
+        {filteredEvents.map(event => (
+          <div className={`ep-card${expandedEventName === event.name ? ' ep-card-expanded' : ''}`} key={event.name}>
             <div className="ep-card-img">
               <img src={event.img} alt={event.name} decoding="async" />
               <span className="ep-tag">{event.tag}</span>
@@ -165,11 +165,11 @@ export default function EventsPage() {
                   Register Now ⚡
                 </a>
                 <button className="ep-explore-btn" onClick={() => setModalEvent(event)}>Explore →</button>
-                <button className="ep-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedIndex(expandedIndex === i ? null : i)}>
-                  {expandedIndex === i ? 'Collapse' : 'Expand'}
+                <button className="ep-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedEventName(expandedEventName === event.name ? null : event.name)}>
+                  {expandedEventName === event.name ? 'Collapse' : 'Expand'}
                 </button>
               </div>
-              {expandedIndex === i && (
+              {expandedEventName === event.name && (
                 <div className="ep-expanded-details" style={{marginTop:'1rem',background:'rgba(5, 18, 9, 0.98)',border:'1px solid rgba(211, 183, 91, 0.35)',padding:'1rem',borderRadius:'8px'}}>
                   <strong>Team:</strong> {event.team}<br/>
                   <strong>Description:</strong> {event.desc}

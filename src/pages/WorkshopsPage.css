@@ -11,6 +11,7 @@
 .workshops-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: start;
   gap: 1.4rem;
   max-width: 1240px;
   margin: 0 auto;
@@ -26,6 +27,12 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
   transition: transform 160ms ease, border-color 160ms ease;
   overflow: hidden;
+  align-self: start;
+  height: 620px;
+}
+
+.ws-card.ws-card-expanded {
+  height: auto;
 }
 
 .ws-card::before {
@@ -94,6 +101,12 @@
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.9rem;
   color: rgba(231, 220, 179, 0.72);
+}
+
+.ws-duration {
+  color: #e8cf72;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .ws-topics {
@@ -168,6 +181,10 @@
 
   .ws-card-img {
     height: 210px;
+  }
+
+  .ws-card {
+    height: auto;
   }
 
 }

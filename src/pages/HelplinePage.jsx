@@ -1,5 +1,12 @@
 import './HelplinePage.css'
 
+const helplineContacts = [
+  { name: 'P. Praneeth', phone: '9121962349' },
+  { name: 'R. Nikhil', phone: '6304151312' },
+  { name: 'Lokesh', phone: '8008982765' },
+  { name: 'Jayanth', phone: '8328520563' },
+]
+
 const faqs = [
   { q: 'Where is the event held?', a: 'JNTUK University College of Engineering, Kakinada — EEE Department Block.' },
   { q: 'Is there a registration fee?', a: 'Yes, basic registration fees apply based on your package (Basic, Food, Accommodation).' },
@@ -20,6 +27,21 @@ export default function HelplinePage() {
       </div>
 
       <div className="helpline-content">
+        <section className="contacts-section">
+          <h2 className="hl-section-title">📞 Helpline Contacts</h2>
+          <div className="contacts-grid">
+            {helplineContacts.map(contact => (
+              <div className="contact-card" key={contact.phone}>
+                <div className="contact-role">Helpline</div>
+                <div className="contact-name">{contact.name}</div>
+                <a href={`tel:${contact.phone}`} className="contact-phone">
+                  📞 {contact.phone}
+                </a>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="faq-section" style={{ marginTop: '4rem' }}>
           <h2 className="hl-section-title">❓ Frequently Asked Questions</h2>
           <div className="faq-list">

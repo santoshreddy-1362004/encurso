@@ -55,7 +55,7 @@ export default function Footer() {
         <div className="footer-divider" />
         <div className="footer-bottom">
           <p>© 2026 ENCURSO 2026 — EEE Department. All rights reserved.</p>
-          <p className="made-with">Made with ⚡ and passion</p>
+          <p className="made-with">Website built by Santosh Reddy</p>
         </div>
       </div>
     </footer>

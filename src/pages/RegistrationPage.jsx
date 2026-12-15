@@ -29,12 +29,12 @@ export default function RegistrationPage() {
           </div>
 
           <p className="reg-step-text">
-            Complete the basic registration for <strong className="reg-highlight">₹99</strong>. This provides the ENCURSO ID required for workshop and event registrations.
+            Complete your preferred package registration. This provides the ENCURSO ID required for workshop and event registrations.
           </p>
           <ul className="reg-options-list">
-            <li className="reg-option-item">✅ Basic</li>
-            <li className="reg-option-item">✅ Basic + Food</li>
-            <li className="reg-option-item">✅ Basic + Food + Accommodation</li>
+            <li className="reg-option-item">✅ Basic — ₹99 for 2 days</li>
+            <li className="reg-option-item">✅ Basic + Food — ₹99 + ₹450 = ₹549 for 2 days</li>
+            <li className="reg-option-item">✅ Basic + Food + Accommodation — ₹99 + ₹600 = ₹699</li>
           </ul>
 
           <div className="reg-links">

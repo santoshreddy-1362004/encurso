@@ -9,7 +9,7 @@ const workshops = [
     subtitle: 'Virtual & Augmented Reality for Electrical Engineering',
     img: '/vr workshop.png',
     instructor: 'Exar Global Solutions Pvt. Ltd., ARcharya',
-    duration: 'Workshop',
+    duration: '2 Days — 22 & 23 December',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Step into the future of Electrical Engineering with Virtual & Augmented Reality! Powered by the ARcharya platform, this hands-on workshop lets you explore 3D virtual laboratories, perform interactive electrical experiments in a risk-free environment, and experience the ELI methodology firsthand—bridging classroom theory with real-world lab mastery.',
     topics: ['3D Virtual Laboratories', 'Interactive Electrical Experiments', 'ARcharya Platform', 'ELI Methodology'],
@@ -48,7 +48,7 @@ const workshops = [
     subtitle: 'Explore the future of sustainable mobility',
     img: '/liion.png',
     instructor: 'EVRETRON ENERGIES INDIA PRIVATE LIMITED, Hyderabad',
-    duration: 'Workshop',
+    duration: '2 Days — 22 & 23 December',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the future of sustainable mobility through this hands-on workshop on Electric Vehicle Technology. Learn the basics of EV design, battery systems, motors, and charging infrastructure through live demonstrations and practical sessions. Gain real-world insights into energy management and smart transportation while building essential skills for the growing EV industry.',
     topics: ['EV Design', 'Battery Systems', 'Motor Systems', 'Charging Infrastructure'],
@@ -60,7 +60,7 @@ const workshops = [
 
 export default function WorkshopsPage() {
   const [modalIndex, setModalIndex] = useState(null)
-  const [expandedIndex, setExpandedIndex] = useState(null)
+  const [expandedTitle, setExpandedTitle] = useState(null)
   return (
     <div className="workshops-page">
       <div className="workshops-header">
@@ -73,8 +73,8 @@ export default function WorkshopsPage() {
       </div>
 
       <div className="workshops-grid">
-        {workshops.map((w, i) => (
-          <div className={`ws-card${expandedIndex === i ? ' ws-card-expanded' : ''}`} key={w.title}>
+        {workshops.map(w => (
+          <div className={`ws-card${expandedTitle === w.title ? ' ws-card-expanded' : ''}`} key={w.title}>
             <div className="ws-card-img">
               <img src={w.img} alt={w.title} decoding="async" />
             </div>
@@ -102,11 +102,11 @@ export default function WorkshopsPage() {
                   </a>
                 )}
                 <button className="ws-explore-btn" onClick={() => setModalIndex(i)}>Explore →</button>
-                <button className="ws-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedIndex(expandedIndex === i ? null : i)}>
-                  {expandedIndex === i ? 'Collapse' : 'Expand'}
+                <button className="ws-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedTitle(expandedTitle === w.title ? null : w.title)}>
+                  {expandedTitle === w.title ? 'Collapse' : 'Expand'}
                 </button>
               </div>
-              {expandedIndex === i && (
+              {expandedTitle === w.title && (
                 <div className="ws-expanded-details" style={{marginTop:'1rem',background:'rgba(5, 18, 9, 0.98)',border:'1px solid rgba(211, 183, 91, 0.35)',padding:'1rem',borderRadius:'8px', fontSize: '0.9rem'}}>
                   <p style={{marginBottom: '0.5rem'}}>{w.desc}</p>
                   <strong>Topics Covered:</strong>
