@@ -1,19 +1,12 @@
 import './HelplinePage.css'
 
-const workshopCoordinators = [
-  { track: 'IoT Workshop', name: 'A. Lokesh', phone: '8008982765' },
-  { track: 'Drone Workshop', name: 'A. Adarsh', phone: '7671832435' },
-  { track: 'EV Workshop', name: 'A. Jayanth', phone: '8328520563' },
-  { track: 'Embedded Systems', name: 'M. Yashwanth Surya', phone: '9502061344' },
-]
-
 const faqs = [
   { q: 'Where is the event held?', a: 'JNTUK University College of Engineering, Kakinada — EEE Department Block.' },
   { q: 'Is there a registration fee?', a: 'Yes, basic registration fees apply based on your package (Basic, Food, Accommodation).' },
   { q: 'Can I participate in multiple events?', a: 'Yes! You can register for multiple events as long as the timings don\'t overlap.' },
   { q: 'Is accommodation provided?', a: 'Yes, if you select the Basic + Food + Accommodation package during registration.' },
   { q: 'Will certificates be provided?', a: 'Yes, participation and winner certificates will be provided for all events and workshops.' },
-  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2026² is open to students from all colleges across India.' },
+  { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2026 is open to students from all colleges across India.' },
 ]
 
 export default function HelplinePage() {
@@ -27,23 +20,6 @@ export default function HelplinePage() {
       </div>
 
       <div className="helpline-content">
-        <section className="contacts-section">
-          <h2 className="hl-section-title">🔧 Workshop Coordinators</h2>
-          <div className="contacts-grid">
-            {workshopCoordinators.map((c, i) => (
-              <div className="contact-card" key={c.phone}>
-                <div className="contact-role">{c.track}</div>
-                <div className="contact-name">{c.name}</div>
-                <a href={`tel:${c.phone}`} className="contact-phone">
-                  📞 {c.phone}
-                </a>
-              </div>
-            ))}
-          </div>
-        </section>
-
-
-
         <section className="faq-section" style={{ marginTop: '4rem' }}>
           <h2 className="hl-section-title">❓ Frequently Asked Questions</h2>
           <div className="faq-list">

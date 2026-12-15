@@ -5,8 +5,8 @@ import './Navbar.css'
 const navItems = [
   { label: 'Home', path: '/', icon: 'home' },
   { label: 'Register', path: '/register', icon: 'register' },
-  { label: 'Events', path: '/events', icon: 'events' },
   { label: 'Workshops', path: '/workshops', icon: 'workshops' },
+  { label: 'Events', path: '/events', icon: 'events' },
   { label: 'Sponsors', path: '/sponsors', icon: 'sponsors' },
   { label: 'Helpline', path: '/helpline', icon: 'helpline' },
 ]
@@ -62,7 +62,7 @@ export default function Navbar() {
             <img src="/image.png" alt="JNTUK logo" className="nav-logo-img" />
             <div className="nav-logo-text">
               <span className="logo-text">ENCURSO</span>
-              <span className="logo-year">2026²</span>
+              <span className="logo-year">2026</span>
             </div>
           </NavLink>
 

@@ -1,4 +1,5 @@
 import './RegistrationPage.css'
+import { Link } from 'react-router-dom'
 
 export default function RegistrationPage() {
   return (
@@ -8,7 +9,7 @@ export default function RegistrationPage() {
           Registration <span className="electric-text">Process</span>
         </h1>
         <p className="page-subtitle">
-          Follow the steps below to secure your spot at ENCURSO 2026².
+          Follow the steps below to secure your spot at ENCURSO 2026.
         </p>
       </div>
 
@@ -38,7 +39,7 @@ export default function RegistrationPage() {
 
           <div className="reg-links">
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSdHfPpKncTLkLFN39_GwOcyMjQ8uZQG2w0hEO3mj91iTgNnKA/viewform?usp=dialog"
+              href="https://forms.gle/gGFQdDsYj5VfNgCXA"
               target="_blank"
               rel="noopener noreferrer"
               className="main-reg-btn"
@@ -62,6 +63,10 @@ export default function RegistrationPage() {
           <p className="reg-step-text">
             Using the provided ENCURSO ID, participants can then register for their desired workshops and events of interest. Workshop and event registration amounts are separate and are shown with their respective registrations.
           </p>
+          <div className="reg-links reg-category-links">
+            <Link to="/workshops" className="main-reg-btn">Register for Workshops ⚡</Link>
+            <Link to="/events" className="main-reg-btn">Register for Events ⚡</Link>
+          </div>
         </div>
       </div>
     </div>

@@ -22,17 +22,17 @@ const events = [
       'Innovation & Contribution – Novel ideas and practical significance',
       'Response to Questions – Ability to handle queries effectively',
     ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdGVsEXmXT9A0-uDlbwJ9nCeeKlhPZdWqr0i15N6VPq_tb_Bg/viewform?usp=publish-editor',
+    registerUrl: 'https://forms.gle/mkVwAEpoFh7bPLds8',
   },
   {
     name: 'Project Expo',
     icon: '🔧',
     img: '/projectexp.png',
-    desc: 'The Project Expo offers students an opportunity to exhibit their technical projects based on emerging and advanced technologies. Participants can demonstrate practical applications of their knowledge and showcase innovative solutions to real-world problems.',
+    desc: 'Showcase your innovative projects built on the latest technologies. Present your ideas, demonstrate your creativity, gain recognition on a national-level platform, and connect with fellow participants, tech enthusiasts, and industry experts.',
     tag: 'Technical',
     category: 'Technical',
     prize: '₹3,000 / team',
-    entryFee: '₹999 / team',
+    entryFee: '₹999 / project',
     team: '3-4 members',
     evaluation: [
       'Innovation & Creativity – Uniqueness of the project idea',
@@ -41,15 +41,15 @@ const events = [
       'Presentation & Demonstration – Clarity in explaining the project',
       'Team Effort – Coordination and contribution of team members',
     ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSc-BMzVt6Dnl8gjQ5TOz4s0G6K_8Ku8kWCLVzl2ICWy8SQ-og/viewform?usp=dialog',
+    registerUrl: 'https://forms.gle/TwaS1k8jHxB6JHmQ6',
   },
   {
     name: 'Watt-a-Quiz',
     icon: '❓',
     img: '/quiz.png',
-    desc: 'A challenging technical quiz event designed to test participants\' knowledge in core engineering and technology domains.',
-    tag: 'Technical',
-    category: 'Technical',
+    desc: 'A fun event designed to engage participants in an intellectually stimulating competition that tests their knowledge across various non-technical domains.',
+    tag: 'Non-Technical',
+    category: 'Non-Technical',
     prize: '₹1,500 cash',
     entryFee: '₹500 / team',
     team: '2-3 members',
@@ -59,7 +59,7 @@ const events = [
       'Speed – Quick and correct responses',
       'Team Coordination – Collaboration (if team-based)',
     ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSeMbkJjE49OK521ZcEQ3dlzEoOMCPeuuNGW-zk7nnj3gTWNaw/viewform?usp=publish-editor',
+    registerUrl: 'https://forms.gle/uHp766f4eEKyw2cx7',
   },
   {
     name: 'Photography Contest',
@@ -77,7 +77,30 @@ const events = [
       'Storytelling – Message conveyed through the image',
       'Technical Quality – Clarity and overall image quality',
     ],
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSclCodiN-sCYRIYBD0j2fxMcFRaM2U3ezRatOYxesDNOCq8Fg/viewform?usp=publish-editor',
+    registerUrl: 'https://forms.gle/V3QFvYBfYTJtLDqT9',
+  },
+  {
+    name: 'Esports',
+    icon: '🎮',
+    img: '/freefire.png',
+    desc: 'Esports Battle Royale squad tournament for mobile players. Register your squad, follow the official rules, and compete for the total prize pool.',
+    tag: 'Non-Technical',
+    category: 'Non-Technical',
+    prize: '₹2,000 (1st ₹1,500 / 2nd ₹500)',
+    entryFee: '₹200 / squad',
+    team: 'Squad (4 players)',
+    rules: [
+      'Game Mode: Battle Royale (BR). Format: Squad (4 Players).',
+      'Hacks, cheats, scripts, or modified game files are strictly prohibited.',
+      'Panel users and unauthorized third-party tools are not allowed.',
+      'Emulators are not allowed; only mobile players can participate.',
+      'Each squad must consist of 4 registered players with their registered IGN and UID.',
+      'No unauthorized substitutions are allowed.',
+      'All teams must join the room on time. Room ID and password must not be shared with unauthorized players.',
+      'Players must maintain fair play and sportsmanship.',
+      'Violation of tournament rules may result in immediate disqualification. The organizer’s decision is final.',
+    ],
+    registerUrl: 'https://forms.gle/VHojuRQKvYCKeDAY9',
   },
 ]
 
@@ -102,7 +125,7 @@ export default function EventsPage() {
           <span className="electric-text">Electrifying</span> Events
         </h1>
         <div className="page-date-badge">📅 December 22 & 23, 2026</div>
-        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2026².</p>
+        <p className="page-subtitle">Compete. Innovate. Electrify. Join the spark of excellence at ENCURSO 2026.</p>
       </div>
 
       <div className="events-filter">
@@ -158,6 +181,14 @@ export default function EventsPage() {
                       </ul>
                     </div>
                   )}
+                  {event.rules && (
+                    <div style={{marginTop:'0.8rem'}}>
+                      <strong style={{color:'#e8cf72'}}>📜 Official Rules & Regulations:</strong>
+                      <ul style={{marginTop:'0.4rem',paddingLeft:'1.2rem',color:'rgba(255,255,255,0.8)'}}>
+                        {event.rules.map((rule, j) => <li key={j} style={{marginBottom:'0.3rem'}}>{rule}</li>)}
+                      </ul>
+                    </div>
+                  )}
                   <p style={{marginTop:'0.5rem'}}><a href={event.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72'}}>Register for this event</a></p>
                 </div>
               )}
@@ -178,6 +209,14 @@ export default function EventsPage() {
                 <strong style={{color:'#e8cf72'}}>📋 Evaluation Criteria:</strong>
                 <ul style={{marginTop:'0.4rem',paddingLeft:'1.2rem',color:'rgba(255,255,255,0.85)'}}>
                   {modalEvent.evaluation.map((c, j) => <li key={j} style={{marginBottom:'0.3rem'}}>{c}</li>)}
+                </ul>
+              </div>
+            )}
+            {modalEvent.rules && (
+              <div style={{marginTop:'1rem'}}>
+                <strong style={{color:'#e8cf72'}}>📜 Official Rules & Regulations:</strong>
+                <ul style={{marginTop:'0.4rem',paddingLeft:'1.2rem',color:'rgba(255,255,255,0.85)'}}>
+                  {modalEvent.rules.map((rule, j) => <li key={j} style={{marginBottom:'0.3rem'}}>{rule}</li>)}
                 </ul>
               </div>
             )}

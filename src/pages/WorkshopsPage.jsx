@@ -5,47 +5,56 @@ import Modal from '../components/Modal'
 
 const workshops = [
   {
-    title: 'Hands on workshop on "Drone Technology"',
-    subtitle: 'Design, control, and experience UAV systems',
-    img: '/image copy.png',
-    instructor: 'Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kurnool',
-    duration: '2 Days (Dec 22-23)',
+    title: 'VR ElectroXperience',
+    subtitle: 'Virtual & Augmented Reality for Electrical Engineering',
+    img: '/vr workshop.png',
+    instructor: 'Exar Global Solutions Pvt. Ltd., ARcharya',
+    duration: 'Workshop',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
-    desc: 'Get a real-time experience of drone technology by understanding how UAV systems are designed and operated. This hands-on workshop includes live demonstrations and practical sessions covering drone design, flight control, and basic operations. Participants will also explore real-world applications in aerial robotics and autonomous systems, gaining insight into one of the fastest-growing technologies.',
-    topics: ['Drone Assembly', 'Flight Control', 'Aerial Robotics', 'Hands-on Flying'],
-    pricing: '1 Member: ₹1300 | 3 Members: ₹3600 | 5 Members: ₹6000',
-    perks: 'Hands-on practical exposure with live demonstrations',
-    coordinator: 'A. Adarsh (7671832435)',
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdzClSt-_gyp1qmyqzzZPrTLdqIQV5p4-oWCaNAYa1BzBkDOA/viewform?usp=dialog',
+    desc: 'Step into the future of Electrical Engineering with Virtual & Augmented Reality! Powered by the ARcharya platform, this hands-on workshop lets you explore 3D virtual laboratories, perform interactive electrical experiments in a risk-free environment, and experience the ELI methodology firsthand—bridging classroom theory with real-world lab mastery.',
+    topics: ['3D Virtual Laboratories', 'Interactive Electrical Experiments', 'ARcharya Platform', 'ELI Methodology'],
+    pricing: '1 student: Basic + ₹499 | 2 students: 2 Basics + ₹799 | 3 students: 3 Basics + ₹999',
+    perks: 'Hands-on exposure to virtual and augmented reality laboratories',
+    registerUrl: 'https://forms.gle/42v8xrrAVESbKc2B9',
   },
   {
-    title: 'Hands on workshop on "Li-ion battery packs and EVs"',
-    subtitle: 'Powering the future of smart mobility',
-    img: '/image copy 2.png',
+    title: 'Digital Controller for Power Electronic Converters',
+    subtitle: 'One-day workshop on digital control for power electronics',
+    img: '/digital.png',
+    instructor: 'Dr. K. Ravindra & Sri N. Sagar Teja, Dept. of EEE, UCEK, JNTUK',
+    duration: '1 Day — 22 December',
+    venue: 'EEE Dept, UCEK, JNTUK Kakinada',
+    desc: 'Explore the world of digital power electronics through this hands-on workshop! Gain practical insights into digital control techniques, microcontroller and DSP-based implementation, PWM generation, and real-time converter control, bridging theoretical concepts with modern industrial applications.',
+    topics: ['Digital Control Techniques', 'Microcontroller & DSP Implementation', 'PWM Generation', 'Real-time Converter Control'],
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    perks: 'Hands-on digital control and converter implementation',
+    registerUrl: 'https://forms.gle/sAGzBZb8Wx75h9D96',
+  },
+  {
+    title: 'ElectroQuantum Technology',
+    subtitle: 'One-day workshop on quantum engineering',
+    img: '/quantam.png',
+    instructor: 'Amaravati Quantum Valley, Andhra Pradesh',
+    duration: '1 Day — 23 December',
+    venue: 'EEE Dept, UCEK, JNTUK Kakinada',
+    desc: 'Explore the next frontier of Electrical Engineering and Quantum Science! Dive into the fundamentals of quantum computing, quantum sensing, and next-gen quantum hardware in this interactive workshop. Gain insights into India’s National Quantum Mission ecosystem and discover how quantum technologies are revolutionizing computing, secure communication, and modern engineering systems.',
+    topics: ['Quantum Computing', 'Quantum Sensing', 'Next-gen Quantum Hardware', 'National Quantum Mission'],
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    perks: 'Interactive insights into quantum technology and India’s quantum ecosystem',
+    registerUrl: 'https://forms.gle/hRGe8p7YLcReQax59',
+  },
+  {
+    title: 'Hands-on "Li-ion Battery Packs and EVs"',
+    subtitle: 'Explore the future of sustainable mobility',
+    img: '/liion.png',
     instructor: 'EVRETRON ENERGIES INDIA PRIVATE LIMITED, Hyderabad',
-    duration: '2 Days (Dec 22-23)',
+    duration: 'Workshop',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
-    desc: 'Gain practical insight into the rapidly evolving world of Electric Vehicles in this hands-on workshop. Understand EV design, battery technology, motors, and charging infrastructure through live demonstrations and interactive sessions. Explore real-world concepts like energy management and sustainable transportation while developing skills relevant to the growing EV industry.',
-    topics: ['EV Architecture', 'Battery Management', 'Motor Control', 'Charging Infrastructure'],
-    pricing: '1 Member: ₹1000 | 3 Members discount: ₹800 per member',
-    perks: 'Hands-on learning with real-world EV insights',
-    coordinator: 'A. Jayanth (8328520563)',
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSc5_zImhXP45fD4Sc6Dwotc6vM2qHZwNcttqAJJRa5uhelc_g/viewform?usp=dialog',
-  },
-  {
-    title: 'Hands on workshop on "Digital Controllers"',
-    subtitle: 'Build, program, and control real-time embedded systems',
-    img: '/image copy 3.png',
-    instructor: 'Effectronic Systems Pvt Ltd, Amaravati.',
-    duration: '2 Days (Dec 22-23)',
-    venue: 'EEE Dept, UCEK, JNTUK Kakinada',
-    desc: 'Gain hands-on experience with STM32 microcontrollers and dive into the fundamentals of embedded system design. This workshop focuses on ARM Cortex-M architecture and bare-metal (register-level) programming, where participants will learn to configure GPIO, interrupts, and timers while developing basic hardware control applications through practical experiments.',
-    topics: ['STM32 Architecture', 'GPIO & Peripherals', 'Firmware Development', 'RTOS Basics'],
-    pricing: '1 Member: ₹1000 | 3 Members: ₹2500 | 5 Members: ₹4000',
-    perks: 'Hands-on practical experience with embedded systems',
-    note: 'Participants must bring their laptops.',
-    coordinator: 'M. Yashwanth Surya (9502061344), Santosh Reddy',
-    registerUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScHCxYl9-RPHpYkyW3GsacN83jK9dT5466r0VVlaOh5b9_ZDQ/viewform?usp=dialog',
+    desc: 'Explore the future of sustainable mobility through this hands-on workshop on Electric Vehicle Technology. Learn the basics of EV design, battery systems, motors, and charging infrastructure through live demonstrations and practical sessions. Gain real-world insights into energy management and smart transportation while building essential skills for the growing EV industry.',
+    topics: ['EV Design', 'Battery Systems', 'Motor Systems', 'Charging Infrastructure'],
+    pricing: '1 student: Basic + ₹599 | 2 students: 2 Basics + ₹999 | 3 students: 3 Basics + ₹1199',
+    perks: 'Live demonstrations and practical EV technology sessions',
+    registerUrl: 'https://forms.gle/t7bsDrVBypomkMFS9',
   },
 ]
 
@@ -82,14 +91,16 @@ export default function WorkshopsPage() {
                 {w.pricing}
               </div>
               <div className="ws-btn-group">
-                <a
-                  className="ws-enroll-btn"
-                  href={w.registerUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Register Now ⚡
-                </a>
+                {w.registerUrl && (
+                  <a
+                    className="ws-enroll-btn"
+                    href={w.registerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Register Now ⚡
+                  </a>
+                )}
                 <button className="ws-explore-btn" onClick={() => setModalIndex(i)}>Explore →</button>
                 <button className="ws-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedIndex(expandedIndex === i ? null : i)}>
                   {expandedIndex === i ? 'Collapse' : 'Expand'}
@@ -105,8 +116,7 @@ export default function WorkshopsPage() {
                   <p style={{marginBottom: '0.5rem'}}>📍 <strong>Venue:</strong> {w.venue}</p>
                   <p style={{marginBottom: '0.5rem'}}>🎁 <strong>Perks:</strong> {w.perks}</p>
                   {w.note && <p style={{color: '#ff3333', marginBottom: '0.5rem'}}>⚠️ <strong>Note:</strong> {w.note}</p>}
-                  <p style={{marginBottom: '0.5rem'}}>📞 <strong>Coordinator:</strong> {w.coordinator}</p>
-                  <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>
+                  {w.registerUrl && <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>}
                 </div>
               )}
             </div>
@@ -130,8 +140,7 @@ export default function WorkshopsPage() {
                 <strong>Duration:</strong> <br/>{workshops[modalIndex].duration}
               </div>
               <div>
-                <strong>Venue:</strong> <br/>{workshops[modalIndex].venue}<br/><br/>
-                <strong>Coordinator:</strong> <br/>{workshops[modalIndex].coordinator}
+                <strong>Venue:</strong> <br/>{workshops[modalIndex].venue}
               </div>
             </div>
             <strong>Topics:</strong>
@@ -146,9 +155,11 @@ export default function WorkshopsPage() {
                 ⚠️ <strong>Note:</strong> {workshops[modalIndex].note}
               </div>
             )}
-            <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-              <a href={workshops[modalIndex].registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#10150b', background: '#e8cf72', padding: '1rem 2rem', borderRadius: '50px', fontWeight:'bold', textDecoration: 'none', display: 'inline-block', textTransform: 'uppercase', letterSpacing: '1px'}}>Register Now ⚡</a>
-            </div>
+            {workshops[modalIndex].registerUrl && (
+              <div style={{ textAlign: 'center', marginTop: '2rem' }}>
+                <a href={workshops[modalIndex].registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#10150b', background: '#e8cf72', padding: '1rem 2rem', borderRadius: '50px', fontWeight:'bold', textDecoration: 'none', display: 'inline-block', textTransform: 'uppercase', letterSpacing: '1px'}}>Register Now ⚡</a>
+              </div>
+            )}
           </div>
         )}
       </Modal>

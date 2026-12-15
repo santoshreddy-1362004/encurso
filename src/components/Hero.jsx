@@ -136,7 +136,7 @@ export default function Hero() {
             ENCURSO
           </span>
           <span className="title-line-2">
-            <span className="year-text">2026²</span>
+            <span className="year-text">2026</span>
           </span>
         </h1>
         <div className="hero-date-banner">
@@ -175,42 +175,26 @@ export default function Hero() {
 
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5rem' }}>
           <div className="registration-tag-bounce" style={{ background: 'rgba(255, 51, 51, 0.15)', border: '1px solid #ff3333', color: '#ffaaaa', padding: '0.8rem 1.5rem', borderRadius: '50px', fontWeight: 'bold', fontSize: '0.95rem', boxShadow: '0 0 15px rgba(255,51,51,0.4)', textTransform: 'uppercase', letterSpacing: '1px', textAlign: 'center' }}>
-            🚨 Registrations close before 20 December 🚨
+            🚨 Registrations open today at 5 PM 🚨
           </div>
-          <Link to="/register" className="btn-primary" style={{ padding: '1rem 3rem', fontSize: '1.2rem', background: '#00f0ff', color: '#0a1a2f', textDecoration: 'none', borderRadius: '50px', fontWeight: 'bold', boxShadow: '0 0 20px rgba(0,240,255,0.4)', transition: 'all 0.3s' }}>
+          <Link to="/register" className="btn-primary hero-register-btn">
             Register Now ⚡
           </Link>
-          <div className="hero-buttons">
-            <Link to="/events" className="btn-primary">
-              <span className="btn-text">Explore Events</span>
-              <span className="btn-spark" />
-            </Link>
-            <Link to="/workshops" className="btn-primary">
-              <span className="btn-text">Explore Workshops</span>
-              <span className="btn-spark" />
-            </Link>
-          </div>
         </div>
         <div className="hero-stats">
           <div className="stat-item">
-            <span className="stat-number electric-text">4</span>
+            <span className="stat-number electric-text">5</span>
             <span className="stat-label">Events</span>
           </div>
-          <div className="stat-divider" />
           <div className="stat-item">
-            <span className="stat-number electric-text">3</span>
+            <span className="stat-number electric-text">4</span>
             <span className="stat-label">Workshops</span>
           </div>
-          <div className="stat-divider" />
           <div className="stat-item">
             <span className="stat-number electric-text">100+</span>
             <span className="stat-label">Participants</span>
           </div>
         </div>
-      </div>
-      <div className="hero-scroll-indicator">
-        <div className="scroll-line" />
-        <span>SCROLL DOWN</span>
       </div>
     </section>
   )

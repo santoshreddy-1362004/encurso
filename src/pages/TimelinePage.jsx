@@ -25,7 +25,7 @@ export default function TimelinePage() {
           <span className="electric-text">Event</span> Timeline
         </h1>
         <div className="page-date-badge">📅 December 22 & 23, 2026</div>
-        <p className="page-subtitle">Your complete schedule for ENCURSO 2026² — plan your day, don't miss a spark!</p>
+        <p className="page-subtitle">Your complete schedule for ENCURSO 2026 — plan your day, don't miss a spark!</p>
       </div>
 
       <div className="timeline-container">

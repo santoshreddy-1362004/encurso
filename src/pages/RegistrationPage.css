@@ -154,6 +154,16 @@
   margin-bottom: 2rem;
 }
 
+.reg-category-links {
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.reg-category-links .main-reg-btn {
+  flex: 1 1 0;
+  text-align: center;
+}
+
 .main-reg-btn {
   display: inline-block;
   background: #e8cf72;
@@ -213,6 +223,10 @@
     width: 100%;
     text-align: center;
     padding: 1rem 1.5rem;
+  }
+
+  .reg-category-links {
+    flex-direction: column;
   }
   
   .reg-special-note {

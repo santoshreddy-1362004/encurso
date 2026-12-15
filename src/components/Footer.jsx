@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-main">
           <div className="footer-brand">
             <h2 className="footer-logo">
-              <span className="bolt-icon">⚡</span> ENCURSO <span className="footer-year">2026²</span>
+              <span className="bolt-icon">⚡</span> ENCURSO <span className="footer-year">2026</span>
             </h2>
             <p className="footer-dept">Department of Electrical & Electronics Engineering</p>
             <p className="footer-tagline">Where Innovation Meets Voltage</p>
@@ -26,10 +26,10 @@ export default function Footer() {
           <div className="footer-links-section">
             <h4>Workshops</h4>
             <ul>
-              <li><a href="/workshops">IoT Workshop</a></li>
-              <li><a href="/workshops">Drone Workshop</a></li>
-              <li><a href="/workshops">EV Workshop</a></li>
-              <li><a href="/workshops">Embedded Systems</a></li>
+              <li><a href="/workshops">VR ElectroXperience</a></li>
+              <li><a href="/workshops">Digital Controller</a></li>
+              <li><a href="/workshops">ElectroQuantum Technology</a></li>
+              <li><a href="/workshops">Li-ion Battery Packs & EVs</a></li>
             </ul>
           </div>
           <div className="footer-links-section">
@@ -39,17 +39,12 @@ export default function Footer() {
               <li><a href="/events">Project Expo</a></li>
               <li><a href="/events">Watt-a-Quiz</a></li>
               <li><a href="/events">Photography Contest</a></li>
+              <li><a href="/events">Esports</a></li>
             </ul>
           </div>
           <div className="footer-contact">
             <h4>Contact Us</h4>
-            <p style={{marginBottom: '0.2rem'}}><strong>Student Co-ordinators</strong></p>
-            <p>G. Manikanta - 9390140104</p>
-            <p>G. Gnanendra - 9392454542</p>
-            <p style={{marginTop: '0.5rem', marginBottom: '0.2rem'}}><strong>For Further Queries</strong></p>
-            <p>Pardha Praneeth . P - 9121962349</p>
-            <p>Kiran - 8555889268</p>
-            <p style={{marginTop: '0.5rem'}}>📧 encurso2k26@gmail.com</p>
+            <p>📧 encurso2k26@gmail.com</p>
             <div className="footer-socials" style={{marginTop: '1rem'}}>
               <a href="https://www.instagram.com/encurso2k26?igsh=MXVkYzl3cHQwbWY2dQ==" className="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer" title="Instagram">📸</a>
               <a href="https://x.com/Encurso2K26" className="social-icon" aria-label="X" target="_blank" rel="noopener noreferrer" title="X (Twitter)">𝕏</a>
@@ -59,7 +54,7 @@ export default function Footer() {
         </div>
         <div className="footer-divider" />
         <div className="footer-bottom">
-          <p>© 2026 ENCURSO 2026² — EEE Department. All rights reserved.</p>
+          <p>© 2026 ENCURSO 2026 — EEE Department. All rights reserved.</p>
           <p className="made-with">Made with ⚡ and passion</p>
         </div>
       </div>
