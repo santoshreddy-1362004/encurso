@@ -11,6 +11,7 @@ import RegistrationPage from './pages/RegistrationPage'
 import HelplinePage from './pages/HelplinePage'
 import SponsorsPage from './pages/SponsorsPage'
 import './App.css'
+import TimelinePage from './pages/TimelinePage'
 
 function AppContent() {
   useEffect(() => {
@@ -64,6 +65,7 @@ function AppContent() {
           <Route path="/register" element={<RegistrationPage />} />
           <Route path="/sponsors" element={<SponsorsPage />} />
           <Route path="/helpline" element={<HelplinePage />} />
+          <Route path="/timeline" element={<TimelinePage />} />
         </Routes>
       </main>
       <Footer />
