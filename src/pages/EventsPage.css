@@ -184,6 +184,13 @@
   gap: 0.2rem;
 }
 
+.ep-conducted-by {
+  flex-basis: 100%;
+  margin-top: 0.15rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(211, 183, 91, 0.18);
+}
+
 .ep-label {
   font-family: 'Exo 2', sans-serif;
   font-size: 0.7rem;

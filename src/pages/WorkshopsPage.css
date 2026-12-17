@@ -96,11 +96,20 @@
 
 .ws-meta {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
   justify-content: space-between;
   margin-bottom: 1rem;
   font-family: 'Rajdhani', sans-serif;
   font-size: 0.9rem;
   color: rgba(231, 220, 179, 0.72);
+}
+
+.ws-instructor strong {
+  color: #e8cf72;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-size: 0.72rem;
 }
 
 .ws-duration {

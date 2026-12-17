@@ -47,7 +47,7 @@ const workshops = [
     title: 'Hands-on "Li-ion Battery Packs and EVs"',
     subtitle: 'Explore the future of sustainable mobility',
     img: '/liion.png',
-    instructor: 'EVRETRON ENERGIES INDIA PRIVATE LIMITED, Hyderabad',
+    instructor: 'SHAKTRON ACADEMY OF INNOVATION & TECHNOLOGY',
     duration: '2 Days — 22 & 23 December',
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the future of sustainable mobility through this hands-on workshop on Electric Vehicle Technology. Learn the basics of EV design, battery systems, motors, and charging infrastructure through live demonstrations and practical sessions. Gain real-world insights into energy management and smart transportation while building essential skills for the growing EV industry.',
@@ -83,7 +83,7 @@ export default function WorkshopsPage() {
               <p style={{ color: '#e8cf72', marginBottom: '0.8rem', fontSize: '0.9rem', fontStyle: 'italic' }}>{w.subtitle}</p>
               <p className="ws-desc" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{w.desc}</p>
               <div className="ws-meta">
-                <span className="ws-instructor" title={w.instructor} style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: '140px' }}>👤 {w.instructor}</span>
+                <span className="ws-instructor" style={{ flexBasis: '100%', maxWidth: '100%', whiteSpace: 'normal', overflow: 'visible', lineHeight: '1.35' }}><strong>Conducted by:</strong><br />{w.instructor}</span>
                 <span className="ws-duration">⏱️ {w.duration}</span>
               </div>
               <div style={{ margin: '1rem 0', padding: '0.8rem', background: 'rgba(179, 145, 46, 0.1)', border: '1px solid rgba(211, 183, 91, 0.35)', borderRadius: '8px', color: '#fff', fontSize: '0.9rem', textAlign: 'center' }}>

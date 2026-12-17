@@ -15,6 +15,7 @@ const events = [
     prize: '₹1,000',
     entryFee: '₹199',
     team: '1-2 members',
+    conductedBy: 'To be announced',
     evaluation: [
       'Content Quality – Depth of research, originality, and relevance to the domain',
       'Technical Knowledge – Understanding of the subject and clarity in explanation',
@@ -34,6 +35,7 @@ const events = [
     prize: '₹3,000 / team',
     entryFee: '₹999 / project',
     team: '3-4 members',
+    conductedBy: 'To be announced',
     evaluation: [
       'Innovation & Creativity – Uniqueness of the project idea',
       'Technical Implementation – Functionality and working model',
@@ -53,6 +55,7 @@ const events = [
     prize: '₹2,000 (1st ₹1,500 / 2nd ₹500)',
     entryFee: '₹200 / squad',
     team: 'Squad (4 players)',
+    conductedBy: 'To be announced',
     rules: [
       'Game Mode: Battle Royale (BR). Format: Squad (4 Players).',
       'Hacks, cheats, scripts, or modified game files are strictly prohibited.',
@@ -76,6 +79,7 @@ const events = [
     prize: '₹500',
     entryFee: '₹49',
     team: 'Individual',
+    conductedBy: 'To be announced',
     evaluation: [
       'Creativity – Uniqueness of the concept',
       'Composition – Framing, lighting, and focus',
@@ -94,6 +98,7 @@ const events = [
     prize: '₹1,500 cash',
     entryFee: '₹500 / team',
     team: '2-3 members',
+    conductedBy: 'To be announced',
     evaluation: [
       'Technical Knowledge – Depth and accuracy of engineering concepts',
       'Problem Solving – Ability to apply concepts to solve technical problems',
@@ -101,6 +106,19 @@ const events = [
       'Team Coordination – Collaboration (if team-based)',
     ],
     registerUrl: 'https://forms.gle/uHp766f4eEKyw2cx7',
+  },
+  {
+    name: 'Circuit Clash',
+    icon: '⚡',
+    img: '/circuit-clash.svg',
+    desc: 'A technical event designed to test participants understanding of electrical principles and their ability to solve circuit-related problems. This event evaluates participants\' skills in analyzing and solving electrical circuits.',
+    tag: 'Technical',
+    category: 'Technical',
+    prize: '₹1,000',
+    entryFee: '₹199 / team',
+    team: '2-3 members',
+    conductedBy: 'To be announced',
+    registerUrl: 'https://forms.gle/bDNQqvtrjSQmKePA8',
   },
 ]
 
@@ -154,16 +172,19 @@ export default function EventsPage() {
                 <div className="ep-detail"><span className="ep-label">Prize</span><span className="ep-value">{event.prize}</span></div>
                 <div className="ep-detail"><span className="ep-label">Team</span><span className="ep-value">{event.team}</span></div>
                 {event.entryFee && <div className="ep-detail"><span className="ep-label">Entry Fee</span><span className="ep-value">{event.entryFee}</span></div>}
+                <div className="ep-detail ep-conducted-by"><span className="ep-label">Conducted by</span><span className="ep-value">{event.conductedBy}</span></div>
               </div>
               <div className="ep-btn-group">
-                <a
-                  className="ep-register-btn"
-                  href={event.registerUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Register Now ⚡
-                </a>
+                {event.registerUrl && (
+                  <a
+                    className="ep-register-btn"
+                    href={event.registerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Register Now ⚡
+                  </a>
+                )}
                 <button className="ep-explore-btn" onClick={() => setModalEvent(event)}>Explore →</button>
                 <button className="ep-explore-btn" style={{marginLeft:'0.5rem'}} onClick={() => setExpandedEventName(expandedEventName === event.name ? null : event.name)}>
                   {expandedEventName === event.name ? 'Collapse' : 'Expand'}
@@ -172,6 +193,7 @@ export default function EventsPage() {
               {expandedEventName === event.name && (
                 <div className="ep-expanded-details" style={{marginTop:'1rem',background:'rgba(5, 18, 9, 0.98)',border:'1px solid rgba(211, 183, 91, 0.35)',padding:'1rem',borderRadius:'8px'}}>
                   <strong>Team:</strong> {event.team}<br/>
+                  <strong style={{color:'#e8cf72'}}>Conducted by:</strong> {event.conductedBy}<br/>
                   <strong>Description:</strong> {event.desc}
                   {event.evaluation && (
                     <div style={{marginTop:'0.8rem'}}>
@@ -189,7 +211,7 @@ export default function EventsPage() {
                       </ul>
                     </div>
                   )}
-                  <p style={{marginTop:'0.5rem'}}><a href={event.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72'}}>Register for this event</a></p>
+                  {event.registerUrl && <p style={{marginTop:'0.5rem'}}><a href={event.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72'}}>Register for this event</a></p>}
                 </div>
               )}
             </div>
@@ -203,6 +225,7 @@ export default function EventsPage() {
             <img src={modalEvent.img} alt={modalEvent.name} style={{width:'100%',borderRadius:'8px',marginBottom:'1rem'}} />
             <p>{modalEvent.desc}</p>
             <strong>Team:</strong> {modalEvent.team}<br/>
+            <strong style={{color:'#e8cf72'}}>Conducted by:</strong> {modalEvent.conductedBy}<br/>
             {modalEvent.entryFee && <><strong style={{color: '#39ff14'}}>Entry Fee:</strong> <span style={{color: '#39ff14'}}>{modalEvent.entryFee}</span><br/></>}
             {modalEvent.evaluation && (
               <div style={{marginTop:'1rem'}}>
@@ -220,7 +243,7 @@ export default function EventsPage() {
                 </ul>
               </div>
             )}
-            <a href={modalEvent.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72',fontWeight:'bold',marginTop:'1rem',display:'inline-block'}}>Register Now ⚡</a>
+            {modalEvent.registerUrl && <a href={modalEvent.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72',fontWeight:'bold',marginTop:'1rem',display:'inline-block'}}>Register Now ⚡</a>}
           </div>
         )}
       </Modal>

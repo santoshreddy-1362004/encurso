@@ -103,12 +103,14 @@
 }
 
 .tl-time {
-  font-family: 'Orbitron', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 0.8rem;
   color: #e8cf72;
   display: block;
   margin-bottom: 0.35rem;
   letter-spacing: 1px;
+  font-variant-numeric: tabular-nums slashed-zero;
+  white-space: nowrap;
 }
 
 .tl-event {
