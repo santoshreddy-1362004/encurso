@@ -26,7 +26,9 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the world of digital power electronics through this hands-on workshop! Gain practical insights into digital control techniques, microcontroller and DSP-based implementation, PWM generation, and real-time converter control, bridging theoretical concepts with modern industrial applications.',
     topics: ['Digital Control Techniques', 'Microcontroller & DSP Implementation', 'PWM Generation', 'Real-time Converter Control'],
-    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹500',
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    originalPricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹699 | 3 students: 3 Basics + ₹799',
+    discountLabel: 'UPDATED PRICE',
     perks: 'Hands-on digital control and converter implementation',
     registerUrl: 'https://forms.gle/sAGzBZb8Wx75h9D96',
   },
@@ -39,7 +41,9 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the next frontier of Electrical Engineering and Quantum Science! Dive into the fundamentals of quantum computing, quantum sensing, and next-gen quantum hardware in this interactive workshop. Gain insights into India’s National Quantum Mission ecosystem and discover how quantum technologies are revolutionizing computing, secure communication, and modern engineering systems.',
     topics: ['Quantum Computing', 'Quantum Sensing', 'Next-gen Quantum Hardware', 'National Quantum Mission'],
-    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹500',
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    originalPricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹699 | 3 students: 3 Basics + ₹799',
+    discountLabel: 'UPDATED PRICE',
     perks: 'Interactive insights into quantum technology and India’s quantum ecosystem',
     registerUrl: 'https://forms.gle/hRGe8p7YLcReQax59',
   },
@@ -94,7 +98,7 @@ export default function WorkshopsPage() {
                     <strong>Original:</strong>{' '}<del>{w.originalPricing}</del>
                   </div>
                 )}
-                {w.originalPricing && <div style={{ color: '#39ff14', fontWeight: '800', marginBottom: '0.25rem' }}>20% DISCOUNTED PRICE</div>}
+                {w.originalPricing && <div style={{ color: '#39ff14', fontWeight: '800', marginBottom: '0.25rem' }}>{w.discountLabel || '20% DISCOUNTED PRICE'}</div>}
                 {w.pricing}
               </div>
               <div className="ws-btn-group">
@@ -143,7 +147,7 @@ export default function WorkshopsPage() {
                   <strong>Original:</strong><br/><del>{workshops[modalIndex].originalPricing}</del>
                 </div>
               )}
-              {workshops[modalIndex].originalPricing && <div style={{ color: '#39ff14', fontWeight: '900', marginBottom: '0.45rem' }}>20% DISCOUNTED PRICE</div>}
+              {workshops[modalIndex].originalPricing && <div style={{ color: '#39ff14', fontWeight: '900', marginBottom: '0.45rem' }}>{workshops[modalIndex].discountLabel || '20% DISCOUNTED PRICE'}</div>}
               <span style={{ fontSize: '1.1rem' }}>{workshops[modalIndex].pricing.split(' | ').map((p, idx) => <span key={idx} style={{display: 'block', margin: '0.3rem 0'}}>{p}</span>)}</span>
             </div>
             <p style={{lineHeight: '1.6', marginBottom: '1rem'}}>{workshops[modalIndex].desc}</p>
