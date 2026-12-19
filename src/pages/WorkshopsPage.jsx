@@ -12,7 +12,8 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Step into the future of Electrical Engineering with Virtual & Augmented Reality! Powered by the ARcharya platform, this hands-on workshop lets you explore 3D virtual laboratories, perform interactive electrical experiments in a risk-free environment, and experience the ELI methodology firsthand—bridging classroom theory with real-world lab mastery.',
     topics: ['3D Virtual Laboratories', 'Interactive Electrical Experiments', 'ARcharya Platform', 'ELI Methodology'],
-    pricing: '1 student: Basic + ₹399 (20% OFF from ₹499) | 2 students: 2 Basics + ₹639 (20% OFF from ₹799) | 3 students: 3 Basics + ₹799 (20% OFF from ₹999)',
+    pricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹639 | 3 students: 3 Basics + ₹799',
+    originalPricing: '1 student: Basic + ₹499 | 2 students: 2 Basics + ₹799 | 3 students: 3 Basics + ₹999',
     perks: 'Hands-on exposure to virtual and augmented reality laboratories',
     registerUrl: 'https://forms.gle/42v8xrrAVESbKc2B9',
   },
@@ -25,7 +26,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the world of digital power electronics through this hands-on workshop! Gain practical insights into digital control techniques, microcontroller and DSP-based implementation, PWM generation, and real-time converter control, bridging theoretical concepts with modern industrial applications.',
     topics: ['Digital Control Techniques', 'Microcontroller & DSP Implementation', 'PWM Generation', 'Real-time Converter Control'],
-    pricing: '1 student: Basic + ₹239 (20% OFF from ₹299) | 2 students: 2 Basics + ₹399 (20% OFF from ₹499) | 3 students: 3 Basics + ₹479 (20% OFF from ₹599)',
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹500',
     perks: 'Hands-on digital control and converter implementation',
     registerUrl: 'https://forms.gle/sAGzBZb8Wx75h9D96',
   },
@@ -38,7 +39,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the next frontier of Electrical Engineering and Quantum Science! Dive into the fundamentals of quantum computing, quantum sensing, and next-gen quantum hardware in this interactive workshop. Gain insights into India’s National Quantum Mission ecosystem and discover how quantum technologies are revolutionizing computing, secure communication, and modern engineering systems.',
     topics: ['Quantum Computing', 'Quantum Sensing', 'Next-gen Quantum Hardware', 'National Quantum Mission'],
-    pricing: '1 student: Basic + ₹239 (20% OFF from ₹299) | 2 students: 2 Basics + ₹399 (20% OFF from ₹499) | 3 students: 3 Basics + ₹479 (20% OFF from ₹599)',
+    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹500',
     perks: 'Interactive insights into quantum technology and India’s quantum ecosystem',
     registerUrl: 'https://forms.gle/hRGe8p7YLcReQax59',
   },
@@ -51,7 +52,8 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the future of sustainable mobility through this hands-on workshop on Electric Vehicle Technology. Learn the basics of EV design, battery systems, motors, and charging infrastructure through live demonstrations and practical sessions. Gain real-world insights into energy management and smart transportation while building essential skills for the growing EV industry.',
     topics: ['EV Design', 'Battery Systems', 'Motor Systems', 'Charging Infrastructure'],
-    pricing: '1 student: Basic + ₹479 (20% OFF from ₹599) | 2 students: 2 Basics + ₹799 (20% OFF from ₹999) | 3 students: 3 Basics + ₹959 (20% OFF from ₹1199)',
+    pricing: '1 student: Basic + ₹479 | 2 students: 2 Basics + ₹799 | 3 students: 3 Basics + ₹959',
+    originalPricing: '1 student: Basic + ₹599 | 2 students: 2 Basics + ₹999 | 3 students: 3 Basics + ₹1199',
     perks: 'Live demonstrations and practical EV technology sessions',
     registerUrl: 'https://forms.gle/t7bsDrVBypomkMFS9',
   },
@@ -87,6 +89,12 @@ export default function WorkshopsPage() {
               </div>
               <div style={{ margin: '1rem 0', padding: '0.8rem', background: 'rgba(179, 145, 46, 0.1)', border: '1px solid rgba(211, 183, 91, 0.35)', borderRadius: '8px', color: '#fff', fontSize: '0.9rem', textAlign: 'center' }}>
                 💰 <strong style={{ color: '#e8cf72' }}>Pricing:</strong><br/>
+                {w.originalPricing && (
+                  <div style={{ margin: '0.35rem 0', color: 'rgba(255,255,255,0.55)' }}>
+                    <strong>Original:</strong>{' '}<del>{w.originalPricing}</del>
+                  </div>
+                )}
+                {w.originalPricing && <div style={{ color: '#39ff14', fontWeight: '800', marginBottom: '0.25rem' }}>20% DISCOUNTED PRICE</div>}
                 {w.pricing}
               </div>
               <div className="ws-btn-group">
@@ -130,6 +138,12 @@ export default function WorkshopsPage() {
             <img src={workshops[modalIndex].img} alt={workshops[modalIndex].title} style={{width:'100%',borderRadius:'8px',marginBottom:'1rem'}} />
             <div style={{ margin: '1rem 0', padding: '1rem', background: 'rgba(5, 18, 9, 0.98)', border: '1px solid rgba(211, 183, 91, 0.45)', borderRadius: '8px', color: '#fff', textAlign: 'center' }}>
               <strong style={{ color: '#e8cf72', fontSize: '1.2rem' }}>💰 Workshop Pricing</strong><br/><br/>
+              {workshops[modalIndex].originalPricing && (
+                <div style={{ marginBottom: '0.6rem', color: 'rgba(255,255,255,0.55)' }}>
+                  <strong>Original:</strong><br/><del>{workshops[modalIndex].originalPricing}</del>
+                </div>
+              )}
+              {workshops[modalIndex].originalPricing && <div style={{ color: '#39ff14', fontWeight: '900', marginBottom: '0.45rem' }}>20% DISCOUNTED PRICE</div>}
               <span style={{ fontSize: '1.1rem' }}>{workshops[modalIndex].pricing.split(' | ').map((p, idx) => <span key={idx} style={{display: 'block', margin: '0.3rem 0'}}>{p}</span>)}</span>
             </div>
             <p style={{lineHeight: '1.6', marginBottom: '1rem'}}>{workshops[modalIndex].desc}</p>

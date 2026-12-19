@@ -25,7 +25,7 @@ export default function RegistrationPage() {
 
           <div className="reg-special-note">
             <span className="reg-note-icon">🚨</span>
-            <span>Special Note: For Non-Technical Events, NO NEED for Basic Registration!</span>
+            <span>Special Note: For Non-Technical Events, Basic Registration is NOT REQUIRED.</span>
           </div>
 
           <p className="reg-step-text">
@@ -34,7 +34,7 @@ export default function RegistrationPage() {
           <ul className="reg-options-list">
             <li className="reg-option-item">✅ Basic — ₹99 for 2 days</li>
             <li className="reg-option-item">✅ Basic + Food — ₹99 + ₹450 = ₹549 for 2 days</li>
-            <li className="reg-option-item">✅ Basic + Food + Accommodation — ₹99 + ₹550 = ₹649</li>
+            <li className="reg-option-item">✅ Basic + Food + Accommodation — ₹99 + ₹550 = ₹649 for 2 days</li>
           </ul>
 
           <div className="reg-links">

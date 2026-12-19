@@ -9,9 +9,9 @@ const helplineContacts = [
 
 const faqs = [
   { q: 'Where is the event held?', a: 'JNTUK University College of Engineering, Kakinada — EEE Department Block.' },
-  { q: 'Is there a registration fee?', a: 'Yes, basic registration fees apply based on your package (Basic, Food, Accommodation).' },
+  { q: 'Is there a registration fee?', a: 'Basic registration packages are ₹99, ₹549 with food, or ₹649 with food and accommodation. Non-technical events do not require basic registration.' },
   { q: 'Can I participate in multiple events?', a: 'Yes! You can register for multiple events as long as the timings don\'t overlap.' },
-  { q: 'Is accommodation provided?', a: 'Yes, if you select the Basic + Food + Accommodation package for ₹649 (₹99 + ₹550) during registration.' },
+  { q: 'Is accommodation provided?', a: 'Yes, if you select the Basic + Food + Accommodation package during registration.' },
   { q: 'Will certificates be provided?', a: 'Yes, participation and winner certificates will be provided for all events and workshops.' },
   { q: 'Can students from other colleges participate?', a: 'Absolutely! ENCURSO 2K26 is open to students from all colleges across India.' },
 ]

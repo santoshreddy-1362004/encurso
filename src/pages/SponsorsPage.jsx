@@ -1,51 +1,102 @@
 import './SponsorsPage.css'
 
-const sponsors = [
-	{
-		name: 'JNTUK',
-		fullName: 'Jawaharlal Nehru Technological University Kakinada',
-		description: 'University Sponsor',
-		logoImg: '/2.jpg.jpeg',
-	},
-	{
-		name: 'Exar Global Solutions Pvt. Ltd.',
-		description: 'Technology Sponsor',
-		logoImg: '',
-	},
+const marchSponsors = [
+  {
+    name: 'Indian Bank',
+    description: 'Empowering innovation and excellence in technology.',
+    logoImg: '/image copy 5.png'
+  },
+  {
+    name: 'JNTUK',
+    fullName: 'Jawaharlal Nehru Technological University Kakinada',
+    description: 'University Partner',
+    logoImg: '/2.jpg.jpeg'
+  },
+  {
+    name: 'ISTS',
+    fullName: 'International School of Technology and Sciences for Women',
+    description: 'Promoting education and empowering women in the tech industry.',
+    logoImg: '/image copy 7.png'
+  },
+  {
+    name: 'Canara Bank',
+    description: 'A dedicated partner in driving technical advancements and student success.',
+    logoImg: '/image copy 6.png'
+  },
+  {
+    name: 'Mr. KV Ramana',
+    fullName: 'Deputy Executive Engineer, AP TRANSCO, Kakinada',
+    description: 'Alumni Sponsor',
+    logoImg: '/5.jpg.jpeg'
+  },
+  {
+    name: 'Sri. Rama Koteswar Rao',
+    fullName: 'ECOSAK, JNTU Hyderabad',
+    description: 'Sponsor',
+    logoImg: '/6.jpg.jpeg'
+  },
+  {
+    name: 'Cyber TechTrix',
+    description: 'Pioneering cyber solutions and supporting the next generation of engineers.',
+    logoImg: '/Untitled design.jpg (2).jpeg'
+  },
+  {
+    name: 'JNTUK EEE Alumni',
+    description: 'Supporting the next generation of electrical engineers.',
+    logoImg: '/8.jpg.jpeg'
+  }
+]
+
+const decemberSponsors = [
+  {
+    name: 'JNTUK',
+    fullName: 'Jawaharlal Nehru Technological University Kakinada',
+    description: 'University Partner',
+    logoImg: '/2.jpg.jpeg'
+  },
+  {
+    name: 'Exar Global Solutions Pvt. Ltd.',
+    description: 'Technology and innovation partner.',
+    logoImg: '/exar.png'
+  }
 ]
 
 export default function SponsorsPage() {
-	return (
-		<div className="sponsors-page">
-			<div className="sponsors-header">
-				<h1 className="page-title">
-					All <span className="electric-text">Sponsors</span>
-				</h1>
-			</div>
+  return (
+    <div className="sponsors-page">
+      <div className="sponsors-header">
+        <h1 className="page-title">
+          All <span className="electric-text">Sponsors</span>
+        </h1>
+      </div>
 
-			<div className="sponsors-grid">
-				{sponsors.map((s, i) => (
-					<div
-						className="sponsor-card"
-						key={i}
-						style={{ animationDelay: `${i * 0.15}s` }}
-					>
-						<div className="sponsor-logo-container">
-							{s.logoImg && (
-								<img
-									src={s.logoImg}
-									alt={s.name}
-									className="sponsor-logo-img"
-								/>
-							)}
-						</div>
-						{/* Removed sponsor role as requested */}
-						<h3 className="sponsor-name">{s.name}</h3>
-						{s.fullName && <div className="sponsor-fullname">{s.fullName}</div>}
-						<p className="sponsor-desc">{s.description}</p>
-					</div>
-				))}
-			</div>
-		</div>
-	)
+      <h2 className="timeline-day-heading" style={{marginBottom:'1.5rem'}}>ENCURSO 2K26 — December Sponsors</h2>
+      <div className="sponsors-grid">
+        {decemberSponsors.map((s, i) => (
+          <div className="sponsor-card" key={`december-${i}`} style={{ animationDelay: `${i * 0.15}s` }}>
+            <div className="sponsor-logo-container">
+              <img src={s.logoImg} alt={s.name} className="sponsor-logo-img" />
+            </div>
+            <h3 className="sponsor-name">{s.name}</h3>
+            {s.fullName && <div className="sponsor-fullname">{s.fullName}</div>}
+            <p className="sponsor-desc">{s.description}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2 className="timeline-day-heading" style={{margin:'3rem 0 1.5rem'}}>ENCURSO 2K26 — March Sponsors</h2>
+      <div className="sponsors-grid">
+        {marchSponsors.map((s, i) => (
+          <div className="sponsor-card" key={`march-${i}`} style={{ animationDelay: `${i * 0.15}s` }}>
+            <div className="sponsor-logo-container">
+              <img src={s.logoImg} alt={s.name} className="sponsor-logo-img" />
+            </div>
+            <h3 className="sponsor-name">{s.name}</h3>
+            {s.fullName && <div className="sponsor-fullname">{s.fullName}</div>}
+            <p className="sponsor-desc">{s.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
 }
