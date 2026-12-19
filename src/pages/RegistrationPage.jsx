@@ -34,7 +34,7 @@ export default function RegistrationPage() {
           <ul className="reg-options-list">
             <li className="reg-option-item">✅ Basic — ₹99 for 2 days</li>
             <li className="reg-option-item">✅ Basic + Food — ₹99 + ₹450 = ₹549 for 2 days</li>
-            <li className="reg-option-item">✅ Basic + Food + Accommodation — ₹99 + ₹600 = ₹699</li>
+            <li className="reg-option-item">✅ Basic + Food + Accommodation — ₹99 + ₹550 = ₹649</li>
           </ul>
 
           <div className="reg-links">

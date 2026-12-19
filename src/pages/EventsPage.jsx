@@ -1,4 +1,3 @@
-
 import './EventsPage.css'
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -29,7 +28,7 @@ const events = [
     name: 'Project Expo',
     icon: '🔧',
     img: '/projectexp.png',
-    desc: 'Showcase your innovative projects built on the latest technologies. Present your ideas, demonstrate your creativity, gain recognition on a national-level platform, and connect with fellow participants, tech enthusiasts, and industry experts.',
+    desc: 'Showcase your innovative projects built on the latest technologies. Present your ideas, demonstrate your creativity, gain recognition on a national-level platform, and connect with fellow participants, tech enthusiasts, and industry experts. Timing: 22 December 2026, 2:00 PM – 5:00 PM, as listed in the timeline.',
     tag: 'Technical',
     category: 'Technical',
     prize: '₹3,000 / team',
@@ -49,7 +48,7 @@ const events = [
     name: 'Esports',
     icon: '🎮',
     img: '/freefire.png',
-    desc: 'Esports Battle Royale squad tournament for mobile players. Register your squad, follow the official rules, and compete for the total prize pool.',
+    desc: 'Esports Battle Royale squad tournament for mobile players. Register your squad, follow the official rules, and compete for the total prize pool. No basic registration is required. Timing: please refer to the official timeline for the event schedule.',
     tag: 'Non-Technical',
     category: 'Non-Technical',
     prize: '₹2,000 (1st ₹1,500 / 2nd ₹500)',
@@ -73,7 +72,7 @@ const events = [
     name: 'Photography Contest',
     icon: '📸',
     img: '/image%20copy%209.png',
-    desc: 'Capture stunning moments and express creativity through photography. Let your photos tell a compelling story.',
+    desc: 'Capture stunning moments and express creativity through photography. Let your photos tell a compelling story. No basic registration is required. Timing: please refer to the official timeline for the event schedule.',
     tag: 'Non-Technical',
     category: 'Non-Technical',
     prize: '₹500',
@@ -92,7 +91,7 @@ const events = [
     name: 'Watt-a-Quiz',
     icon: '❓',
     img: '/quiz.png',
-    desc: 'A fun event designed to engage participants in an intellectually stimulating competition that tests their knowledge across various non-technical domains.',
+    desc: 'A fun event designed to engage participants in an intellectually stimulating competition that tests knowledge across diverse domains. No basic registration is required. Timing: 23 December 2026, 12:00 PM – 1:00 PM, as listed in the timeline.',
     tag: 'Non-Technical',
     category: 'Non-Technical',
     prize: '₹1,500 cash',

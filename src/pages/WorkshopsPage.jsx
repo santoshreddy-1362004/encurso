@@ -1,4 +1,3 @@
-
 import './WorkshopsPage.css'
 import { useState } from 'react'
 import Modal from '../components/Modal'
@@ -13,7 +12,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Step into the future of Electrical Engineering with Virtual & Augmented Reality! Powered by the ARcharya platform, this hands-on workshop lets you explore 3D virtual laboratories, perform interactive electrical experiments in a risk-free environment, and experience the ELI methodology firsthand—bridging classroom theory with real-world lab mastery.',
     topics: ['3D Virtual Laboratories', 'Interactive Electrical Experiments', 'ARcharya Platform', 'ELI Methodology'],
-    pricing: '1 student: Basic + ₹499 | 2 students: 2 Basics + ₹799 | 3 students: 3 Basics + ₹999',
+    pricing: '1 student: Basic + ₹399 (20% OFF from ₹499) | 2 students: 2 Basics + ₹639 (20% OFF from ₹799) | 3 students: 3 Basics + ₹799 (20% OFF from ₹999)',
     perks: 'Hands-on exposure to virtual and augmented reality laboratories',
     registerUrl: 'https://forms.gle/42v8xrrAVESbKc2B9',
   },
@@ -26,7 +25,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the world of digital power electronics through this hands-on workshop! Gain practical insights into digital control techniques, microcontroller and DSP-based implementation, PWM generation, and real-time converter control, bridging theoretical concepts with modern industrial applications.',
     topics: ['Digital Control Techniques', 'Microcontroller & DSP Implementation', 'PWM Generation', 'Real-time Converter Control'],
-    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    pricing: '1 student: Basic + ₹239 (20% OFF from ₹299) | 2 students: 2 Basics + ₹399 (20% OFF from ₹499) | 3 students: 3 Basics + ₹479 (20% OFF from ₹599)',
     perks: 'Hands-on digital control and converter implementation',
     registerUrl: 'https://forms.gle/sAGzBZb8Wx75h9D96',
   },
@@ -39,7 +38,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the next frontier of Electrical Engineering and Quantum Science! Dive into the fundamentals of quantum computing, quantum sensing, and next-gen quantum hardware in this interactive workshop. Gain insights into India’s National Quantum Mission ecosystem and discover how quantum technologies are revolutionizing computing, secure communication, and modern engineering systems.',
     topics: ['Quantum Computing', 'Quantum Sensing', 'Next-gen Quantum Hardware', 'National Quantum Mission'],
-    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
+    pricing: '1 student: Basic + ₹239 (20% OFF from ₹299) | 2 students: 2 Basics + ₹399 (20% OFF from ₹499) | 3 students: 3 Basics + ₹479 (20% OFF from ₹599)',
     perks: 'Interactive insights into quantum technology and India’s quantum ecosystem',
     registerUrl: 'https://forms.gle/hRGe8p7YLcReQax59',
   },
@@ -52,7 +51,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the future of sustainable mobility through this hands-on workshop on Electric Vehicle Technology. Learn the basics of EV design, battery systems, motors, and charging infrastructure through live demonstrations and practical sessions. Gain real-world insights into energy management and smart transportation while building essential skills for the growing EV industry.',
     topics: ['EV Design', 'Battery Systems', 'Motor Systems', 'Charging Infrastructure'],
-    pricing: '1 student: Basic + ₹599 | 2 students: 2 Basics + ₹999 | 3 students: 3 Basics + ₹1199',
+    pricing: '1 student: Basic + ₹479 (20% OFF from ₹599) | 2 students: 2 Basics + ₹799 (20% OFF from ₹999) | 3 students: 3 Basics + ₹959 (20% OFF from ₹1199)',
     perks: 'Live demonstrations and practical EV technology sessions',
     registerUrl: 'https://forms.gle/t7bsDrVBypomkMFS9',
   },
