@@ -53,7 +53,8 @@
 .events-page-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  align-items: start;
+  grid-auto-rows: 1fr;
+  align-items: stretch;
   gap: 1.4rem;
   max-width: 1240px;
   margin: 0 auto;
@@ -74,12 +75,7 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
   transition: transform 160ms ease, border-color 160ms ease;
   overflow: hidden;
-  align-self: start;
-  height: auto;
-}
-
-.ep-card.ep-card-expanded {
-  height: auto;
+  height: 100%;
 }
 
 .ep-card::before {

@@ -29,6 +29,7 @@ const workshops = [
     pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
     originalPricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹699 | 3 students: 3 Basics + ₹799',
     discountLabel: 'UPDATED PRICE',
+    registrationClosed: true,
     perks: 'Hands-on digital control and converter implementation',
     registerUrl: 'https://forms.gle/sAGzBZb8Wx75h9D96',
   },
@@ -41,9 +42,7 @@ const workshops = [
     venue: 'EEE Dept, UCEK, JNTUK Kakinada',
     desc: 'Explore the next frontier of Electrical Engineering and Quantum Science! Dive into the fundamentals of quantum computing, quantum sensing, and next-gen quantum hardware in this interactive workshop. Gain insights into India’s National Quantum Mission ecosystem and discover how quantum technologies are revolutionizing computing, secure communication, and modern engineering systems.',
     topics: ['Quantum Computing', 'Quantum Sensing', 'Next-gen Quantum Hardware', 'National Quantum Mission'],
-    pricing: '1 student: Basic + ₹299 | 2 students: 2 Basics + ₹499 | 3 students: 3 Basics + ₹599',
-    originalPricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹699 | 3 students: 3 Basics + ₹799',
-    discountLabel: 'UPDATED PRICE',
+    pricing: '1 student: Basic + ₹399 | 2 students: 2 Basics + ₹699 | 3 students: 3 Basics + ₹799',
     perks: 'Interactive insights into quantum technology and India’s quantum ecosystem',
     registerUrl: 'https://forms.gle/hRGe8p7YLcReQax59',
   },
@@ -86,6 +85,7 @@ export default function WorkshopsPage() {
             <div className="ws-card-body">
               <h3 className="ws-title">{w.title}</h3>
               <p style={{ color: '#e8cf72', marginBottom: '0.8rem', fontSize: '0.9rem', fontStyle: 'italic' }}>{w.subtitle}</p>
+              {w.registrationClosed && <div className="ws-closed-notice">Slots are full — not accepting registrations</div>}
               <p className="ws-desc" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{w.desc}</p>
               <div className="ws-meta">
                 <span className="ws-instructor" style={{ flexBasis: '100%', maxWidth: '100%', whiteSpace: 'normal', overflow: 'visible', lineHeight: '1.35' }}><strong>Conducted by:</strong><br />{w.instructor}</span>
@@ -102,7 +102,7 @@ export default function WorkshopsPage() {
                 {w.pricing}
               </div>
               <div className="ws-btn-group">
-                {w.registerUrl && (
+                {w.registerUrl && !w.registrationClosed && (
                   <a
                     className="ws-enroll-btn"
                     href={w.registerUrl}
@@ -127,7 +127,7 @@ export default function WorkshopsPage() {
                   <p style={{marginBottom: '0.5rem'}}>📍 <strong>Venue:</strong> {w.venue}</p>
                   <p style={{marginBottom: '0.5rem'}}>🎁 <strong>Perks:</strong> {w.perks}</p>
                   {w.note && <p style={{color: '#ff3333', marginBottom: '0.5rem'}}>⚠️ <strong>Note:</strong> {w.note}</p>}
-                  {w.registerUrl && <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>}
+                  {w.registerUrl && !w.registrationClosed && <p style={{marginTop:'1rem'}}><a href={w.registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#e8cf72', fontWeight: 'bold'}}>Register for this workshop ⚡</a></p>}
                 </div>
               )}
             </div>
@@ -139,6 +139,7 @@ export default function WorkshopsPage() {
           <div>
             <h2 style={{color:'#e8cf72'}}>{workshops[modalIndex].title}</h2>
             <p style={{ color: '#fff', marginBottom: '1rem', fontStyle: 'italic' }}>{workshops[modalIndex].subtitle}</p>
+            {workshops[modalIndex].registrationClosed && <div className="ws-closed-notice">Slots are full — not accepting registrations</div>}
             <img src={workshops[modalIndex].img} alt={workshops[modalIndex].title} style={{width:'100%',borderRadius:'8px',marginBottom:'1rem'}} />
             <div style={{ margin: '1rem 0', padding: '1rem', background: 'rgba(5, 18, 9, 0.98)', border: '1px solid rgba(211, 183, 91, 0.45)', borderRadius: '8px', color: '#fff', textAlign: 'center' }}>
               <strong style={{ color: '#e8cf72', fontSize: '1.2rem' }}>💰 Workshop Pricing</strong><br/><br/>
@@ -172,7 +173,7 @@ export default function WorkshopsPage() {
                 ⚠️ <strong>Note:</strong> {workshops[modalIndex].note}
               </div>
             )}
-            {workshops[modalIndex].registerUrl && (
+            {workshops[modalIndex].registerUrl && !workshops[modalIndex].registrationClosed && (
               <div style={{ textAlign: 'center', marginTop: '2rem' }}>
                 <a href={workshops[modalIndex].registerUrl} target="_blank" rel="noopener noreferrer" style={{color:'#10150b', background: '#e8cf72', padding: '1rem 2rem', borderRadius: '50px', fontWeight:'bold', textDecoration: 'none', display: 'inline-block', textTransform: 'uppercase', letterSpacing: '1px'}}>Register Now ⚡</a>
               </div>
